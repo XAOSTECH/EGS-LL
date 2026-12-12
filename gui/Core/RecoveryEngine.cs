@@ -45,7 +45,7 @@ namespace EgsLL.Core
             GamePath = gamePath;
             ParentDir = Path.GetDirectoryName(gamePath);
             FolderName = Path.GetFileName(gamePath);
-            BackupPath = Path.Combine(ParentDir, FolderName + BackupSuffix);
+            BackupPath = Path.Join(ParentDir, FolderName + BackupSuffix);
         }
 
         /// <summary>
