@@ -409,13 +409,14 @@ namespace EgsLL.Core
             // Use FileSystemWatcher for instant detection + polling as fallback
             var tcs = new TaskCompletionSource<bool>();
 
-            _watcher = new FileSystemWatcher(ParentDir)
+            using var watcher = new FileSystemWatcher(ParentDir)
             {
                 NotifyFilter = NotifyFilters.DirectoryName,
                 EnableRaisingEvents = true
             };
+            _watcher = watcher;
 
-            _watcher.Created += (s, e) =>
+            watcher.Created += (s, e) =>
             {
                 if (string.Equals(e.Name, FolderName, StringComparison.OrdinalIgnoreCase))
                     tcs.TrySetResult(true);
@@ -445,13 +446,8 @@ namespace EgsLL.Core
             }
             finally
             {
-                var watcher = _watcher;
+                watcher.EnableRaisingEvents = false;
                 _watcher = null;
-                if (watcher != null)
-                {
-                    watcher.EnableRaisingEvents = false;
-                    watcher.Dispose();
-                }
             }
         }
 
