@@ -186,7 +186,11 @@ namespace EgsLL.Core
                         displayName = m.DisplayName;
                 }
             }
-            catch { /* best effort */ }
+            catch (UnauthorizedAccessException) { /* best effort */ }
+            catch (IOException) { /* best effort */ }
+            catch (System.Security.SecurityException) { /* best effort */ }
+            catch (NotSupportedException) { /* best effort */ }
+            catch (PathTooLongException) { /* best effort */ }
 
             if (displayName == null)
                 displayName = Path.GetFileName(dirPath);
