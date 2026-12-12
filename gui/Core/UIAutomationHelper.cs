@@ -217,7 +217,7 @@ namespace EgsLL.Core
                         if (string.IsNullOrEmpty(btnName))
                             continue;
 
-                        foreach (string candidate in candidateNames.Where(candidate =>
+                        if (candidateNames.Any(candidate =>
                             btnName.IndexOf(candidate, StringComparison.OrdinalIgnoreCase) >= 0))
                         {
                             var invokeResult = TryInvoke(btn, btnName);
