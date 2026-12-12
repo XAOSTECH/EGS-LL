@@ -63,7 +63,7 @@ namespace EgsLL.Core
             string defaultData = Path.Join(
                 Environment.GetFolderPath(Environment.SpecialFolder.CommonApplicationData),
                 @"Epic\EpicGamesLauncher\Data");
-            string defaultManifests = Path.Combine(defaultData, "Manifests");
+            string defaultManifests = Path.Join(defaultData, "Manifests");
 
             if ((info.ManifestsPath == null || !Directory.Exists(info.ManifestsPath))
                 && Directory.Exists(defaultManifests))
