@@ -383,7 +383,11 @@ namespace EgsLL.Core
             {
                 return UiaResult.Fail("'" + name + "' disappeared before it could be invoked.");
             }
-            catch (Exception ex)
+            catch (InvalidOperationException ex)
+            {
+                return UiaResult.Fail("Error invoking '" + name + "': " + ex.Message);
+            }
+            catch (System.Runtime.InteropServices.COMException ex)
             {
                 return UiaResult.Fail("Error invoking '" + name + "': " + ex.Message);
             }
