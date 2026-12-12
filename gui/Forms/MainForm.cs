@@ -279,7 +279,11 @@ namespace EgsLL.Forms
             {
                 _statusLabel.Text = "Scan canceled.";
             }
-            catch (Exception ex)
+            catch (IOException ex)
+            {
+                _statusLabel.Text = "Scan error: " + ex.Message;
+            }
+            catch (UnauthorizedAccessException ex)
             {
                 _statusLabel.Text = "Scan error: " + ex.Message;
             }
