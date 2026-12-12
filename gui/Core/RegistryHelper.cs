@@ -85,7 +85,7 @@ namespace EgsLL.Core
                 {
                     info.LauncherExe = candidate;
                     if (info.InstallDir == null)
-                        info.InstallDir = Path.Combine(progX86, "Epic Games");
+                        info.InstallDir = Path.Join(progX86, "Epic Games");
                     info.Found = true;
                 }
             }
