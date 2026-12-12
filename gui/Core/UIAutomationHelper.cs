@@ -217,14 +217,12 @@ namespace EgsLL.Core
                         if (string.IsNullOrEmpty(btnName))
                             continue;
 
-                        foreach (string candidate in candidateNames)
+                        foreach (string candidate in candidateNames.Where(candidate =>
+                            btnName.IndexOf(candidate, StringComparison.OrdinalIgnoreCase) >= 0))
                         {
-                            if (btnName.IndexOf(candidate, StringComparison.OrdinalIgnoreCase) >= 0)
-                            {
-                                var invokeResult = TryInvoke(btn, btnName);
-                                if (invokeResult.Success)
-                                    return invokeResult;
-                            }
+                            var invokeResult = TryInvoke(btn, btnName);
+                            if (invokeResult.Success)
+                                return invokeResult;
                         }
                     }
                 }
