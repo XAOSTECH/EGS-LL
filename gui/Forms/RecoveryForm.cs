@@ -353,7 +353,7 @@ namespace EgsLL.Forms
                 string dir = AppDomain.CurrentDomain.BaseDirectory;
                 string stamp = DateTime.Now.ToString("yyyyMMdd_HHmmss");
                 string filename = "egsll_log_" + stamp + ".log";
-                string path = Path.Combine(dir, filename);
+                string path = Path.Join(dir, filename);
 
                 using (var writer = new StreamWriter(path, false, System.Text.Encoding.UTF8))
                 {
