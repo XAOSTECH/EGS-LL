@@ -62,7 +62,23 @@ namespace EgsLL.Core
                     NeedsValidation = GetBool(dict, "bNeedsValidation"),
                 };
             }
-            catch
+            catch (IOException)
+            {
+                return null;
+            }
+            catch (UnauthorizedAccessException)
+            {
+                return null;
+            }
+            catch (ArgumentException)
+            {
+                return null;
+            }
+            catch (NotSupportedException)
+            {
+                return null;
+            }
+            catch (InvalidOperationException)
             {
                 return null;
             }
