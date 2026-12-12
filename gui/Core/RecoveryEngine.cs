@@ -252,7 +252,7 @@ namespace EgsLL.Core
 
                     _userActionTcs = new TaskCompletionSource<bool>();
 
-                    using (var reg = _cts.Token.Register(() => _userActionTcs.TrySetCanceled()))
+                    using (_cts.Token.Register(() => _userActionTcs.TrySetCanceled()))
                     {
                         await _userActionTcs.Task;
                     }
@@ -271,7 +271,7 @@ namespace EgsLL.Core
                             "Download is STILL growing. Please ensure EGS is fully paused and click \u2018I\u2019ve Paused\u2019 again.");
 
                         _userActionTcs = new TaskCompletionSource<bool>();
-                        using (var reg = _cts.Token.Register(() => _userActionTcs.TrySetCanceled()))
+                        using (_cts.Token.Register(() => _userActionTcs.TrySetCanceled()))
                         {
                             await _userActionTcs.Task;
                         }
