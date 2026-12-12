@@ -48,24 +48,17 @@ namespace EgsLL.Core
             string appName = null)
         {
             // Prefer new 3-part URI: apps/{SandboxID}%3A{CatalogID}%3A{ArtifactID}
-            string uri;
-            if (!string.IsNullOrEmpty(catalogNamespace)
+            string uri = !string.IsNullOrEmpty(catalogNamespace)
                 && !string.IsNullOrEmpty(catalogItemId)
-                && !string.IsNullOrEmpty(appName))
-            {
-                uri = string.Format(
+                && !string.IsNullOrEmpty(appName)
+                ? string.Format(
                     "com.epicgames.launcher://apps/{0}%3A{1}%3A{2}?action=install",
                     Uri.EscapeDataString(catalogNamespace),
                     Uri.EscapeDataString(catalogItemId),
-                    Uri.EscapeDataString(appName));
-            }
-            else
-            {
-                // Fallback: old deprecated format
-                uri = string.Format(
+                    Uri.EscapeDataString(appName))
+                : string.Format(
                     "com.epicgames.launcher://apps/{0}?action=install",
                     Uri.EscapeDataString(catalogNamespace ?? ""));
-            }
 
             try
             {
