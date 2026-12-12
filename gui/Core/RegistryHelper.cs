@@ -41,9 +41,9 @@ namespace EgsLL.Core
                 info.Version = ReadLMValue(Uninstall64, "DisplayVersion")
                             ?? ReadLMValue(Uninstall32, "DisplayVersion");
 
-                string exe64 = Path.Combine(info.InstallDir,
+                string exe64 = Path.Join(info.InstallDir,
                     @"Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe");
-                string exe32 = Path.Combine(info.InstallDir,
+                string exe32 = Path.Join(info.InstallDir,
                     @"Launcher\Portal\Binaries\Win32\EpicGamesLauncher.exe");
 
                 if (File.Exists(exe64))
