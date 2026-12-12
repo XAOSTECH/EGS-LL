@@ -87,7 +87,27 @@ namespace EgsLL.Core
                         Process.Start(launcherExe);
                         return true;
                     }
-                    catch
+                    catch (InvalidOperationException)
+                    {
+                        return false;
+                    }
+                    catch (System.ComponentModel.Win32Exception)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.FileNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.DirectoryNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.UnauthorizedAccessException)
+                    {
+                        return false;
+                    }
+                    catch (System.Security.SecurityException)
                     {
                         return false;
                     }
