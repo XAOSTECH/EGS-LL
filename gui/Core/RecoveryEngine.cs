@@ -397,7 +397,61 @@ namespace EgsLL.Core
                 RestoreBackup();
                 OnCompleted(false, "Cancelled. Backup restored.");
             }
-            catch (Exception ex)
+            catch (IOException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (UnauthorizedAccessException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (System.Security.SecurityException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (ArgumentException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (NotSupportedException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (PathTooLongException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (InvalidOperationException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (TimeoutException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (TaskCanceledException ex)
+            {
+                Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
+                RestoreBackup();
+                OnCompleted(false, "Error: " + ex.Message);
+            }
+            catch (AggregateException ex)
             {
                 Report(RecoveryStage.Error, "Unexpected error: " + ex.Message);
                 RestoreBackup();
