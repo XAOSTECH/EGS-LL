@@ -275,7 +275,10 @@ namespace EgsLL.Forms
                     "{0} game(s): {1} registered, {2} discovered on disk",
                     _manifests.Count, registered, discovered);
             }
-            catch (OperationCanceledException) { }
+            catch (OperationCanceledException)
+            {
+                _statusLabel.Text = "Scan canceled.";
+            }
             catch (Exception ex)
             {
                 _statusLabel.Text = "Scan error: " + ex.Message;
