@@ -56,7 +56,7 @@ namespace EgsLL.Core
             if (info.AppDataPath != null && Directory.Exists(info.AppDataPath))
             {
                 info.DataPath = info.AppDataPath;
-                info.ManifestsPath = Path.Combine(info.AppDataPath, "Manifests");
+                info.ManifestsPath = Path.Join(info.AppDataPath, "Manifests");
             }
 
             // Fallback to well-known default
