@@ -230,10 +230,10 @@ namespace EgsLL.Core
                 StringComparer.OrdinalIgnoreCase);
 
             // Manifest entries first (authoritative)
-            foreach (var m in fromManifests)
+            foreach (var m in fromManifests.Where(m =>
+                !string.IsNullOrEmpty(m.InstallLocation)))
             {
-                if (!string.IsNullOrEmpty(m.InstallLocation))
-                    merged[m.InstallLocation] = m;
+                merged[m.InstallLocation] = m;
             }
 
             // Discovered entries fill gaps
