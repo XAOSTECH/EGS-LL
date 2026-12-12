@@ -460,7 +460,7 @@ namespace EgsLL.Core
         private async Task<bool> WaitForDownloadStartAsync(string path, TimeSpan timeout)
         {
             var deadline = DateTime.UtcNow + timeout;
-            string egstorePath = Path.Combine(path, ".egstore");
+            string egstorePath = Path.Join(path, ".egstore");
 
             while (DateTime.UtcNow < deadline && !_cts.Token.IsCancellationRequested)
             {
