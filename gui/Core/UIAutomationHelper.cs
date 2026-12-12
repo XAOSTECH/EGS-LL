@@ -399,7 +399,11 @@ namespace EgsLL.Core
             {
                 return root.FindFirst(TreeScope.Descendants, condition);
             }
-            catch
+            catch (ElementNotAvailableException)
+            {
+                return null;
+            }
+            catch (InvalidOperationException)
             {
                 return null;
             }
