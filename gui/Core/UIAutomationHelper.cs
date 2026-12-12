@@ -331,7 +331,9 @@ namespace EgsLL.Core
                     catch (ElementNotAvailableException) { /* stale element */ }
                 }
             }
-            catch { /* desktop enumeration failed */ }
+            catch (ElementNotAvailableException) { /* desktop enumeration failed */ }
+            catch (InvalidOperationException) { /* desktop enumeration failed */ }
+            catch (System.Runtime.InteropServices.COMException) { /* desktop enumeration failed */ }
 
             return results.ToArray();
         }
