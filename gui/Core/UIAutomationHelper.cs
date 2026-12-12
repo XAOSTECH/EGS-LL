@@ -440,7 +440,8 @@ namespace EgsLL.Core
                     }
                 }
             }
-            catch { /* stale element */ }
+            catch (ElementNotAvailableException) { /* stale element */ }
+            catch (InvalidOperationException) { /* UIA provider state changed */ }
         }
     }
 }
