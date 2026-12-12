@@ -279,7 +279,8 @@ namespace EgsLL.Core
             {
                 Process[] procs;
                 try { procs = Process.GetProcessesByName(procName); }
-                catch { continue; }
+                catch (InvalidOperationException) { continue; }
+                catch (System.ComponentModel.Win32Exception) { continue; }
 
                 foreach (var proc in procs)
                 {
