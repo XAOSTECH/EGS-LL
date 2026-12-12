@@ -472,7 +472,8 @@ namespace EgsLL.Core
                     if (Directory.GetFiles(path, "*", SearchOption.AllDirectories).Length > 0)
                         return true;
                 }
-                catch { /* folder may be briefly locked */ }
+                catch (UnauthorizedAccessException) { /* folder may be briefly locked/inaccessible */ }
+                catch (IOException) { /* folder may be briefly locked/in use */ }
 
                 await Task.Delay(1000, _cts.Token);
             }
