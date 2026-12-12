@@ -211,7 +211,8 @@ namespace EgsLL.Core
                     {
                         string btnName;
                         try { btnName = btn.Current.Name; }
-                        catch { continue; }
+                        catch (ElementNotAvailableException) { continue; }
+                        catch (InvalidOperationException) { continue; }
 
                         if (string.IsNullOrEmpty(btnName))
                             continue;
