@@ -246,7 +246,8 @@ namespace EgsLL.Core
                             var first = sectionButtons[0];
                             string firstName;
                             try { firstName = first.Current.Name ?? "(unnamed)"; }
-                            catch { firstName = "(stale)"; }
+                            catch (ElementNotAvailableException) { firstName = "(stale)"; }
+                            catch (InvalidOperationException) { firstName = "(stale)"; }
 
                             var invokeResult = TryInvoke(first, firstName);
                             if (invokeResult.Success)
