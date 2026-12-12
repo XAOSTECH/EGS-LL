@@ -110,7 +110,8 @@ namespace EgsLL.Core
                         if ((attrs & FileAttributes.ReparsePoint) != 0)
                             continue;
                     }
-                    catch { continue; }
+                    catch (UnauthorizedAccessException) { continue; }
+                    catch (IOException) { continue; }
 
                     // Check if this directory matches any target folder
                     bool isTarget = false;
