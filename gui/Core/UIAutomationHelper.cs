@@ -294,7 +294,9 @@ namespace EgsLL.Core
                         if (element != null)
                             results.Add(element);
                     }
-                    catch { /* process exited or access denied */ }
+                    catch (InvalidOperationException) { /* process exited */ }
+                    catch (System.ComponentModel.Win32Exception) { /* access denied / process query failed */ }
+                    catch (System.Runtime.InteropServices.COMException) { /* UIA/COM interop failure */ }
                 }
             }
 
