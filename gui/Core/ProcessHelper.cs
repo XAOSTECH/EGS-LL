@@ -111,7 +111,247 @@ namespace EgsLL.Core
                 Process.Start(psi);
                 return true;
             }
-            catch
+            catch (InvalidOperationException)
+            {
+                if (launcherExe != null && System.IO.File.Exists(launcherExe))
+                {
+                    try
+                    {
+                        Process.Start(launcherExe);
+                        return true;
+                    }
+                    catch (InvalidOperationException)
+                    {
+                        return false;
+                    }
+                    catch (System.ComponentModel.Win32Exception)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.FileNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.DirectoryNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.PathTooLongException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.IOException)
+                    {
+                        return false;
+                    }
+                    catch (UnauthorizedAccessException)
+                    {
+                        return false;
+                    }
+                }
+                return false;
+            }
+            catch (System.ComponentModel.Win32Exception)
+            {
+                if (launcherExe != null && System.IO.File.Exists(launcherExe))
+                {
+                    try
+                    {
+                        Process.Start(launcherExe);
+                        return true;
+                    }
+                    catch (InvalidOperationException)
+                    {
+                        return false;
+                    }
+                    catch (System.ComponentModel.Win32Exception)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.FileNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.DirectoryNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.PathTooLongException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.IOException)
+                    {
+                        return false;
+                    }
+                    catch (UnauthorizedAccessException)
+                    {
+                        return false;
+                    }
+                }
+                return false;
+            }
+            catch (System.IO.FileNotFoundException)
+            {
+                if (launcherExe != null && System.IO.File.Exists(launcherExe))
+                {
+                    try
+                    {
+                        Process.Start(launcherExe);
+                        return true;
+                    }
+                    catch (InvalidOperationException)
+                    {
+                        return false;
+                    }
+                    catch (System.ComponentModel.Win32Exception)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.FileNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.DirectoryNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.PathTooLongException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.IOException)
+                    {
+                        return false;
+                    }
+                    catch (UnauthorizedAccessException)
+                    {
+                        return false;
+                    }
+                }
+                return false;
+            }
+            catch (System.IO.DirectoryNotFoundException)
+            {
+                if (launcherExe != null && System.IO.File.Exists(launcherExe))
+                {
+                    try
+                    {
+                        Process.Start(launcherExe);
+                        return true;
+                    }
+                    catch (InvalidOperationException)
+                    {
+                        return false;
+                    }
+                    catch (System.ComponentModel.Win32Exception)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.FileNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.DirectoryNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.PathTooLongException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.IOException)
+                    {
+                        return false;
+                    }
+                    catch (UnauthorizedAccessException)
+                    {
+                        return false;
+                    }
+                }
+                return false;
+            }
+            catch (System.IO.PathTooLongException)
+            {
+                if (launcherExe != null && System.IO.File.Exists(launcherExe))
+                {
+                    try
+                    {
+                        Process.Start(launcherExe);
+                        return true;
+                    }
+                    catch (InvalidOperationException)
+                    {
+                        return false;
+                    }
+                    catch (System.ComponentModel.Win32Exception)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.FileNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.DirectoryNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.PathTooLongException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.IOException)
+                    {
+                        return false;
+                    }
+                    catch (UnauthorizedAccessException)
+                    {
+                        return false;
+                    }
+                }
+                return false;
+            }
+            catch (System.IO.IOException)
+            {
+                if (launcherExe != null && System.IO.File.Exists(launcherExe))
+                {
+                    try
+                    {
+                        Process.Start(launcherExe);
+                        return true;
+                    }
+                    catch (InvalidOperationException)
+                    {
+                        return false;
+                    }
+                    catch (System.ComponentModel.Win32Exception)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.FileNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.DirectoryNotFoundException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.PathTooLongException)
+                    {
+                        return false;
+                    }
+                    catch (System.IO.IOException)
+                    {
+                        return false;
+                    }
+                    catch (UnauthorizedAccessException)
+                    {
+                        return false;
+                    }
+                }
+                return false;
+            }
+            catch (UnauthorizedAccessException)
             {
                 if (launcherExe != null && System.IO.File.Exists(launcherExe))
                 {
