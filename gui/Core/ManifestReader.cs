@@ -25,10 +25,9 @@ namespace EgsLL.Core
                 return new List<GameManifest>();
 
             var results = new List<GameManifest>();
-            foreach (GameManifest m in Directory.GetFiles(manifestsPath, "*.item").Select(ReadSingle))
+            foreach (GameManifest m in Directory.GetFiles(manifestsPath, "*.item").Select(ReadSingle).Where(m => m != null))
             {
-                if (m != null)
-                    results.Add(m);
+                results.Add(m);
             }
 
             return results.OrderBy(m => m.DisplayName).ToList();
