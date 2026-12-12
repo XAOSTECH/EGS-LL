@@ -78,7 +78,7 @@ namespace EgsLL.Core
             {
                 string progX86 = Environment.GetFolderPath(
                     Environment.SpecialFolder.ProgramFilesX86);
-                string candidate = Path.Combine(progX86,
+                string candidate = Path.Join(progX86,
                     @"Epic Games\Launcher\Portal\Binaries\Win64\EpicGamesLauncher.exe");
 
                 if (File.Exists(candidate))
