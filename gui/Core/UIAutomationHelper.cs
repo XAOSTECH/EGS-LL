@@ -228,28 +228,25 @@ namespace EgsLL.Core
                 }
 
                 // Strategy 3: search within download-section subtree
-                foreach (var section in DownloadSectionHints.Select(hint =>
+                foreach (var sectionButtons in DownloadSectionHints.Select(hint =>
                     FindDescendant(egsWindow,
                         new PropertyCondition(AutomationElement.NameProperty, hint,
                             PropertyConditionFlags.IgnoreCase)))
-                    .Where(section => section != null))
-                {
-                    var sectionButtons = FindAllSafe(section,
+                    .Where(section => section != null)
+                    .Select(section => FindAllSafe(section,
                         new PropertyCondition(AutomationElement.ControlTypeProperty,
-                            ControlType.Button));
+                            ControlType.Button)))
+                    .Where(buttons => buttons != null && buttons.Count > 0))
+                {
+                    var first = sectionButtons[0];
+                    string firstName;
+                    try { firstName = first.Current.Name ?? "(unnamed)"; }
+                    catch (ElementNotAvailableException) { firstName = "(stale)"; }
+                    catch (InvalidOperationException) { firstName = "(stale)"; }
 
-                    if (sectionButtons != null && sectionButtons.Count > 0)
-                    {
-                        var first = sectionButtons[0];
-                        string firstName;
-                        try { firstName = first.Current.Name ?? "(unnamed)"; }
-                        catch (ElementNotAvailableException) { firstName = "(stale)"; }
-                        catch (InvalidOperationException) { firstName = "(stale)"; }
-
-                        var invokeResult = TryInvoke(first, firstName);
-                        if (invokeResult.Success)
-                            return invokeResult;
-                    }
+                    var invokeResult = TryInvoke(first, firstName);
+                    if (invokeResult.Success)
+                        return invokeResult;
                 }
             }
 
