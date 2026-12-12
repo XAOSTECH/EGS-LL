@@ -363,7 +363,31 @@ namespace EgsLL.Forms
 
                 Log("[+] Log exported to: " + path, Color.FromArgb(80, 220, 80));
             }
-            catch (Exception ex)
+            catch (UnauthorizedAccessException ex)
+            {
+                Log("[X] Failed to export log: " + ex.Message, Color.FromArgb(255, 80, 80));
+            }
+            catch (DirectoryNotFoundException ex)
+            {
+                Log("[X] Failed to export log: " + ex.Message, Color.FromArgb(255, 80, 80));
+            }
+            catch (PathTooLongException ex)
+            {
+                Log("[X] Failed to export log: " + ex.Message, Color.FromArgb(255, 80, 80));
+            }
+            catch (IOException ex)
+            {
+                Log("[X] Failed to export log: " + ex.Message, Color.FromArgb(255, 80, 80));
+            }
+            catch (ArgumentException ex)
+            {
+                Log("[X] Failed to export log: " + ex.Message, Color.FromArgb(255, 80, 80));
+            }
+            catch (NotSupportedException ex)
+            {
+                Log("[X] Failed to export log: " + ex.Message, Color.FromArgb(255, 80, 80));
+            }
+            catch (ObjectDisposedException ex)
             {
                 Log("[X] Failed to export log: " + ex.Message, Color.FromArgb(255, 80, 80));
             }
