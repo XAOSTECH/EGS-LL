@@ -383,7 +383,8 @@ namespace EgsLL.Core
                 if (Directory.Exists(GamePath))
                 {
                     try { Directory.Delete(GamePath, true); }
-                    catch { /* best effort */ }
+                    catch (IOException) { /* best effort */ }
+                    catch (UnauthorizedAccessException) { /* best effort */ }
                 }
 
                 if (!Directory.Exists(GamePath))
