@@ -421,29 +421,38 @@ namespace EgsLL.Core
                     tcs.TrySetResult(true);
             };
 
-            // Also poll in case the watcher misses it
-            Task.Run(async () =>
+            try
             {
-                while (!_cts.Token.IsCancellationRequested)
+                // Also poll in case the watcher misses it
+                Task.Run(async () =>
                 {
-                    if (Directory.Exists(path))
+                    while (!_cts.Token.IsCancellationRequested)
                     {
-                        tcs.TrySetResult(true);
-                        return;
+                        if (Directory.Exists(path))
+                        {
+                            tcs.TrySetResult(true);
+                            return;
+                        }
+                        await Task.Delay(1000);
                     }
-                    await Task.Delay(1000);
+                });
+
+                // Race: watcher/poll vs timeout
+                var timeoutTask = Task.Delay(timeout, _cts.Token);
+                var winner = await Task.WhenAny(tcs.Task, timeoutTask);
+
+                return winner == tcs.Task && tcs.Task.Result;
+            }
+            finally
+            {
+                var watcher = _watcher;
+                _watcher = null;
+                if (watcher != null)
+                {
+                    watcher.EnableRaisingEvents = false;
+                    watcher.Dispose();
                 }
-            });
-
-            // Race: watcher/poll vs timeout
-            var timeoutTask = Task.Delay(timeout, _cts.Token);
-            var winner = await Task.WhenAny(tcs.Task, timeoutTask);
-
-            _watcher.EnableRaisingEvents = false;
-            _watcher.Dispose();
-            _watcher = null;
-
-            return winner == tcs.Task && tcs.Task.Result;
+            }
         }
 
         /// <summary>
