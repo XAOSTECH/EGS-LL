@@ -2,6 +2,7 @@ using System;
 using System.Diagnostics;
 using System.Linq;
 using System.Runtime.InteropServices;
+using Microsoft.Win32.SafeHandles;
 
 namespace EgsLL.Core
 {
@@ -21,11 +22,7 @@ namespace EgsLL.Core
         private static extern int NtResumeProcess(IntPtr processHandle);
 
         [DllImport("kernel32.dll", SetLastError = true)]
-        private static extern IntPtr OpenProcess(uint access, bool inherit, int pid);
-
-        [DllImport("kernel32.dll", SetLastError = true)]
-        [return: MarshalAs(UnmanagedType.Bool)]
-        private static extern bool CloseHandle(IntPtr handle);
+        private static extern SafeProcessHandle OpenProcess(uint access, bool inherit, int pid);
 
         private const uint PROCESS_SUSPEND_RESUME = 0x0800;
 
