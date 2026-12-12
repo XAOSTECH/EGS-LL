@@ -228,7 +228,7 @@ namespace EgsLL.Core
                 }
 
                 // Strategy 3: search within download-section subtree
-                foreach (var sectionButtons in DownloadSectionHints.Select(hint =>
+                foreach (AutomationElement first in DownloadSectionHints.Select(hint =>
                     FindDescendant(egsWindow,
                         new PropertyCondition(AutomationElement.NameProperty, hint,
                             PropertyConditionFlags.IgnoreCase)))
@@ -236,9 +236,9 @@ namespace EgsLL.Core
                     .Select(section => FindAllSafe(section,
                         new PropertyCondition(AutomationElement.ControlTypeProperty,
                             ControlType.Button)))
-                    .Where(buttons => buttons != null && buttons.Count > 0))
+                    .Where(buttons => buttons != null && buttons.Count > 0)
+                    .Select(buttons => buttons[0]))
                 {
-                    var first = sectionButtons[0];
                     string firstName;
                     try { firstName = first.Current.Name ?? "(unnamed)"; }
                     catch (ElementNotAvailableException) { firstName = "(stale)"; }
