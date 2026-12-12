@@ -538,10 +538,14 @@ namespace EgsLL.Core
                 foreach (string file in Directory.GetFiles(path, "*", SearchOption.AllDirectories))
                 {
                     try { total += new FileInfo(file).Length; }
-                    catch { /* skip locked files */ }
+                    catch (UnauthorizedAccessException) { /* skip inaccessible files */ }
+                    catch (IOException) { /* skip locked/transient IO files */ }
                 }
             }
-            catch { /* access denied etc. */ }
+            catch (UnauthorizedAccessException) { /* access denied etc. */ }
+            catch (IOException) { /* transient IO/enumeration errors */ }
+            catch (DirectoryNotFoundException) { /* folder removed during scan */ }
+            catch (System.Security.SecurityException) { /* security restrictions */ }
 
             return total;
         }
