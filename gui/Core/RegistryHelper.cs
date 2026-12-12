@@ -102,7 +102,19 @@ namespace EgsLL.Core
                     return key?.GetValue(valueName) as string;
                 }
             }
-            catch
+            catch (UnauthorizedAccessException)
+            {
+                return null;
+            }
+            catch (IOException)
+            {
+                return null;
+            }
+            catch (System.Security.SecurityException)
+            {
+                return null;
+            }
+            catch (ObjectDisposedException)
             {
                 return null;
             }
