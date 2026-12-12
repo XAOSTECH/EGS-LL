@@ -237,13 +237,11 @@ namespace EgsLL.Core
             }
 
             // Discovered entries fill gaps
-            foreach (var d in fromScan)
+            foreach (var d in fromScan.Where(d =>
+                !string.IsNullOrEmpty(d.InstallLocation)
+                && !merged.ContainsKey(d.InstallLocation)))
             {
-                if (!string.IsNullOrEmpty(d.InstallLocation)
-                    && !merged.ContainsKey(d.InstallLocation))
-                {
-                    merged[d.InstallLocation] = d;
-                }
+                merged[d.InstallLocation] = d;
             }
 
             return merged.Values.OrderBy(g => g.DisplayName).ToList();
