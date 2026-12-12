@@ -22,12 +22,14 @@ namespace EgsLL.Forms
         private Label _titleLabel;
         private Panel _topPanel;
         private CancellationTokenSource _scanCts;
+        private readonly ToolTip _toolTip;
 
         private List<GameManifest> _manifests = new List<GameManifest>();
 
         public MainForm()
         {
             InitializeComponent();
+            _toolTip = new ToolTip();
             LoadGames();
         }
 
@@ -194,7 +196,7 @@ namespace EgsLL.Forms
             Controls.Add(_statusBar);
         }
 
-        private static Button CreateButton(string text, string tooltip)
+        private Button CreateButton(string text, string tooltip)
         {
             var btn = new Button
             {
@@ -210,8 +212,7 @@ namespace EgsLL.Forms
             btn.FlatAppearance.BorderColor = Color.FromArgb(80, 80, 80);
             btn.FlatAppearance.MouseOverBackColor = Color.FromArgb(0, 120, 140);
 
-            var tt = new ToolTip();
-            tt.SetToolTip(btn, tooltip);
+            _toolTip.SetToolTip(btn, tooltip);
 
             return btn;
         }
