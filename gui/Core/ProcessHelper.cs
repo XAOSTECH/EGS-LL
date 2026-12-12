@@ -1,31 +1,14 @@
 using System;
 using System.Diagnostics;
 using System.Linq;
-using System.Runtime.InteropServices;
-using Microsoft.Win32.SafeHandles;
 
 namespace EgsLL.Core
 {
     /// <summary>
-    /// Launch, detect, suspend, and resume the EGS launcher process.
-    /// Uses NtSuspendProcess/NtResumeProcess to pause downloads without
-    /// modifying any EGS files or registry keys.
+    /// Launch, detect, and control the EGS launcher process.
     /// </summary>
     public static class ProcessHelper
     {
-        // --- Native interop for process suspend/resume ---
-
-        [DllImport("ntdll.dll", SetLastError = true)]
-        private static extern int NtSuspendProcess(IntPtr processHandle);
-
-        [DllImport("ntdll.dll", SetLastError = true)]
-        private static extern int NtResumeProcess(IntPtr processHandle);
-
-        [DllImport("kernel32.dll", SetLastError = true)]
-        private static extern SafeProcessHandle OpenProcess(uint access, bool inherit, int pid);
-
-        private const uint PROCESS_SUSPEND_RESUME = 0x0800;
-
         private const string EGS_PROCESS_NAME = "EpicGamesLauncher";
 
         // EGS may split downloads into a separate process.
