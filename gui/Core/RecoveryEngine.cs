@@ -301,7 +301,51 @@ namespace EgsLL.Core
 
                     Report(RecoveryStage.SwapComplete, "Folder swap complete!");
                 }
-                catch (Exception ex)
+                catch (IOException ex)
+                {
+                    Report(RecoveryStage.Error, "Swap failed: " + ex.Message);
+
+                    if (usedNtSuspend)
+                        ProcessHelper.ResumeEgs();
+
+                    OnCompleted(false,
+                        "Swap failed. Your files are at: " + BackupPath);
+                    return;
+                }
+                catch (UnauthorizedAccessException ex)
+                {
+                    Report(RecoveryStage.Error, "Swap failed: " + ex.Message);
+
+                    if (usedNtSuspend)
+                        ProcessHelper.ResumeEgs();
+
+                    OnCompleted(false,
+                        "Swap failed. Your files are at: " + BackupPath);
+                    return;
+                }
+                catch (DirectoryNotFoundException ex)
+                {
+                    Report(RecoveryStage.Error, "Swap failed: " + ex.Message);
+
+                    if (usedNtSuspend)
+                        ProcessHelper.ResumeEgs();
+
+                    OnCompleted(false,
+                        "Swap failed. Your files are at: " + BackupPath);
+                    return;
+                }
+                catch (PathTooLongException ex)
+                {
+                    Report(RecoveryStage.Error, "Swap failed: " + ex.Message);
+
+                    if (usedNtSuspend)
+                        ProcessHelper.ResumeEgs();
+
+                    OnCompleted(false,
+                        "Swap failed. Your files are at: " + BackupPath);
+                    return;
+                }
+                catch (NotSupportedException ex)
                 {
                     Report(RecoveryStage.Error, "Swap failed: " + ex.Message);
 
