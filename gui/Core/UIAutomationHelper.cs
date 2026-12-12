@@ -347,7 +347,15 @@ namespace EgsLL.Core
             {
                 return root.FindAll(TreeScope.Descendants, condition);
             }
-            catch
+            catch (ElementNotAvailableException)
+            {
+                return null;
+            }
+            catch (InvalidOperationException)
+            {
+                return null;
+            }
+            catch (System.Runtime.InteropServices.COMException)
             {
                 return null;
             }
