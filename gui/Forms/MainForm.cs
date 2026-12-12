@@ -229,7 +229,11 @@ namespace EgsLL.Forms
                 PopulateGrid();
                 _statusLabel.Text = string.Format("{0} game(s) from EGS manifests", _manifests.Count);
             }
-            catch (Exception ex)
+            catch (IOException ex)
+            {
+                _statusLabel.Text = "Error: " + ex.Message;
+            }
+            catch (UnauthorizedAccessException ex)
             {
                 _statusLabel.Text = "Error: " + ex.Message;
             }
