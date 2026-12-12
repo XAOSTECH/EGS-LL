@@ -328,7 +328,7 @@ namespace EgsLL.Core
                             }
                         }
                     }
-                    catch { /* stale element */ }
+                    catch (ElementNotAvailableException) { /* stale element */ }
                 }
             }
             catch { /* desktop enumeration failed */ }
