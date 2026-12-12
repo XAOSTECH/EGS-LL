@@ -99,7 +99,7 @@ namespace EgsLL.Core
         public static bool HasEgstore(string gamePath)
         {
             if (!Directory.Exists(gamePath)) return false;
-            string egstore = Path.Combine(gamePath, ".egstore");
+            string egstore = Path.Join(gamePath, ".egstore");
             return Directory.Exists(egstore);
         }
 
@@ -108,7 +108,7 @@ namespace EgsLL.Core
         /// </summary>
         public static bool HasChunkManifests(string gamePath)
         {
-            string egstore = Path.Combine(gamePath, ".egstore");
+            string egstore = Path.Join(gamePath, ".egstore");
             if (!Directory.Exists(egstore)) return false;
 
             return Directory.GetFiles(egstore, "*.manifest").Length > 0;
