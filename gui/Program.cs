@@ -41,7 +41,11 @@ namespace EgsLL
                     return principal.IsInRole(WindowsBuiltInRole.Administrator);
                 }
             }
-            catch
+            catch (UnauthorizedAccessException)
+            {
+                return false;
+            }
+            catch (System.Security.SecurityException)
             {
                 return false;
             }
