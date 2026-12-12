@@ -393,14 +393,10 @@ namespace EgsLL.Forms
             var info = RegistryHelper.GetInstallInfo();
             string msg;
 
-            if (!info.Found)
-            {
-                msg = "Epic Games Store installation not detected.\n\n" +
-                      "Checked standard registry paths and default install locations.";
-            }
-            else
-            {
-                msg = string.Format(
+            msg = !info.Found
+                ? "Epic Games Store installation not detected.\n\n" +
+                  "Checked standard registry paths and default install locations."
+                : string.Format(
                     "Epic Games Store Installation\n\n" +
                     "Install Dir:    {0}\n" +
                     "Launcher Exe:   {1}\n" +
@@ -416,7 +412,6 @@ namespace EgsLL.Forms
                     info.ManifestsPath ?? "N/A",
                     info.AppDataPath ?? "N/A",
                     ProcessHelper.IsEgsRunning() ? "Yes" : "No");
-            }
 
             MessageBox.Show(msg, "EGS-LL -- EGS Info", MessageBoxButtons.OK,
                 MessageBoxIcon.Information);
