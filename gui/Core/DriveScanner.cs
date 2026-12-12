@@ -170,7 +170,7 @@ namespace EgsLL.Core
             string dirPath,
             Dictionary<string, GameManifest> found)
         {
-            string egstore = Path.Combine(dirPath, ".egstore");
+            string egstore = Path.Join(dirPath, ".egstore");
             if (!Directory.Exists(egstore)) return false;
             if (found.ContainsKey(dirPath)) return true;
 
