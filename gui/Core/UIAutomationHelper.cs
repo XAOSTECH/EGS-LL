@@ -230,12 +230,11 @@ namespace EgsLL.Core
                 }
 
                 // Strategy 3: search within download-section subtree
-                foreach (string hint in DownloadSectionHints)
-                {
-                    var section = FindDescendant(egsWindow,
+                foreach (var section in DownloadSectionHints.Select(hint =>
+                    FindDescendant(egsWindow,
                         new PropertyCondition(AutomationElement.NameProperty, hint,
-                            PropertyConditionFlags.IgnoreCase));
-
+                            PropertyConditionFlags.IgnoreCase))))
+                {
                     if (section != null)
                     {
                         var sectionButtons = FindAllSafe(section,
