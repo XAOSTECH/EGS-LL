@@ -422,7 +422,7 @@ namespace EgsLL.Core
             };
 
             // Also poll in case the watcher misses it
-            var pollTask = Task.Run(async () =>
+            Task.Run(async () =>
             {
                 while (!_cts.Token.IsCancellationRequested)
                 {
