@@ -452,17 +452,13 @@ namespace EgsLL.Core
             bool any = false;
             string lastError = null;
 
-            foreach (var name in EGS_PROCESS_NAMES)
+            foreach (var proc in EGS_PROCESS_NAMES.SelectMany(name => Process.GetProcessesByName(name)))
             {
-                var procs = Process.GetProcessesByName(name);
-                foreach (var proc in procs)
-                {
-                    string r;
-                    if (ResumeProcess(proc.Id, out r))
-                        any = true;
-                    else
-                        lastError = r;
-                }
+                string r;
+                if (ResumeProcess(proc.Id, out r))
+                    any = true;
+                else
+                    lastError = r;
             }
 
             if (!any)
