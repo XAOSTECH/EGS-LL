@@ -70,41 +70,74 @@ namespace EgsLL.Core
                 Process.Start(psi);
                 return true;
             }
-            catch
+            catch (InvalidOperationException)
             {
-                // URI scheme not registered — try launching the exe directly
-                if (launcherExe != null && System.IO.File.Exists(launcherExe))
-                {
-                    try
-                    {
-                        Process.Start(launcherExe);
-                        return true;
-                    }
-                    catch (InvalidOperationException)
-                    {
-                        return false;
-                    }
-                    catch (System.ComponentModel.Win32Exception)
-                    {
-                        return false;
-                    }
-                    catch (System.IO.FileNotFoundException)
-                    {
-                        return false;
-                    }
-                    catch (System.IO.DirectoryNotFoundException)
-                    {
-                        return false;
-                    }
-                    catch (System.UnauthorizedAccessException)
-                    {
-                        return false;
-                    }
-                    catch (System.Security.SecurityException)
-                    {
-                        return false;
-                    }
-                }
+                return TryLaunchExecutable(launcherExe);
+            }
+            catch (System.ComponentModel.Win32Exception)
+            {
+                return TryLaunchExecutable(launcherExe);
+            }
+            catch (System.IO.IOException)
+            {
+                return TryLaunchExecutable(launcherExe);
+            }
+            catch (UnauthorizedAccessException)
+            {
+                return TryLaunchExecutable(launcherExe);
+            }
+            catch (System.Security.SecurityException)
+            {
+                return TryLaunchExecutable(launcherExe);
+            }
+            catch (ObjectDisposedException)
+            {
+                return TryLaunchExecutable(launcherExe);
+            }
+            catch (NotSupportedException)
+            {
+                return TryLaunchExecutable(launcherExe);
+            }
+        }
+
+        private static bool TryLaunchExecutable(string launcherExe)
+        {
+            if (string.IsNullOrEmpty(launcherExe) || !System.IO.File.Exists(launcherExe))
+            {
+                return false;
+            }
+
+            try
+            {
+                Process.Start(launcherExe);
+                return true;
+            }
+            catch (InvalidOperationException)
+            {
+                return false;
+            }
+            catch (System.ComponentModel.Win32Exception)
+            {
+                return false;
+            }
+            catch (System.IO.IOException)
+            {
+                return false;
+            }
+            catch (UnauthorizedAccessException)
+            {
+                return false;
+            }
+            catch (System.Security.SecurityException)
+            {
+                return false;
+            }
+            catch (ObjectDisposedException)
+            {
+                return false;
+            }
+            catch (NotSupportedException)
+            {
                 return false;
             }
         }
