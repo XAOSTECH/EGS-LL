@@ -3,10 +3,1649 @@
     "repository": "EGS-LL",
     "current_branch": "main",
     "repo_url": "https://github.com/XAOSTECH/EGS-LL",
-    "generated": "2026-10-19T02:07:17Z",
+    "generated": "2026-12-21T02:58:46Z",
     "max_commits": 500
   },
   "commits": [
+  {
+    "sha": "29a1f011c6c7777d995a85a8406c8bdd614ba58f",
+    "short": "29a1f01",
+    "parents": "c27a68fcf288080ae60e7c3cd50d3241aff11ede",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-21T02:55:21Z",
+    "timestamp": 1797821721,
+    "subject": "chore(workflows): update source-resolved action dependencies",
+    "refs": "HEAD -> main, origin/main"
+  },
+  {
+    "sha": "11b96c2b8702343ce87789b3b0f4fe2caabc05c0",
+    "short": "11b96c2",
+    "parents": "c27a68fcf288080ae60e7c3cd50d3241aff11ede",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-21T02:55:21Z",
+    "timestamp": 1797821721,
+    "subject": "chore(workflows): update source-resolved action dependencies",
+    "refs": "origin/chore/update-actions-20261221-025521"
+  },
+  {
+    "sha": "c27a68fcf288080ae60e7c3cd50d3241aff11ede",
+    "short": "c27a68f",
+    "parents": "7abb8796365bb7997bd4bc12e479023fe84950fa",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-14T17:21:40Z",
+    "timestamp": 1797268900,
+    "subject": "fix(ProcessHelper): narrow launch exception handling",
+    "refs": ""
+  },
+  {
+    "sha": "7954348bacd10579871706d9753d79a0d2b33799",
+    "short": "7954348",
+    "parents": "b7961d8562999ede362664f152b864c30fa8e70b",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-14T13:32:37+01:00",
+    "timestamp": 1797251557,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": "origin/fix/security-autofix-20261214-123607"
+  },
+  {
+    "sha": "f450c862c484a97a789dd092e148733a2f5d4356",
+    "short": "f450c86",
+    "parents": "80fabffa85422893e2f15fa0c35370d600d7eba6",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-14T13:32:37+01:00",
+    "timestamp": 1797251557,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": "tag: backup/main-pre-drop-20261214T170106Z, origin/fix/security-autofix-20261214-170556, origin/fix/security-autofix-20261214-170210"
+  },
+  {
+    "sha": "7abb8796365bb7997bd4bc12e479023fe84950fa",
+    "short": "7abb879",
+    "parents": "80fabffa85422893e2f15fa0c35370d600d7eba6",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-14T13:32:37+01:00",
+    "timestamp": 1797251557,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": ""
+  },
+  {
+    "sha": "b7961d8562999ede362664f152b864c30fa8e70b",
+    "short": "b7961d8",
+    "parents": "a6cfa370863c9084cbff0479090b077f6bdd891e",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-14T11:25:56Z",
+    "timestamp": 1797247556,
+    "subject": "chore: update CHANGELOG for v0.1.1",
+    "refs": "tag: v0.1.1, origin/fix/security-autofix-20261214-112634"
+  },
+  {
+    "sha": "80fabffa85422893e2f15fa0c35370d600d7eba6",
+    "short": "80fabff",
+    "parents": "0febf7c01683fde2630dcd31aa16e2a8642e77ed",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-14T11:25:56Z",
+    "timestamp": 1797247556,
+    "subject": "chore: update CHANGELOG for v0.1.1",
+    "refs": ""
+  },
+  {
+    "sha": "a6cfa370863c9084cbff0479090b077f6bdd891e",
+    "short": "a6cfa37",
+    "parents": "74768b141c356a5400884dc63b56bd86af8ae54f",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-14T11:22:24Z",
+    "timestamp": 1797247344,
+    "subject": "chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose",
+    "refs": "origin/fix/security-autofix-20261214-112418"
+  },
+  {
+    "sha": "0febf7c01683fde2630dcd31aa16e2a8642e77ed",
+    "short": "0febf7c",
+    "parents": "74768b141c356a5400884dc63b56bd86af8ae54f",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-14T11:22:24Z",
+    "timestamp": 1797247344,
+    "subject": "chore: humanise hard-wrapped comments and prose",
+    "refs": ""
+  },
+  {
+    "sha": "54e03df91581823c8988a324552d69bf257b7a9d",
+    "short": "54e03df",
+    "parents": "74768b141c356a5400884dc63b56bd86af8ae54f",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-14T11:22:24Z",
+    "timestamp": 1797247344,
+    "subject": "chore: humanise hard-wrapped comments and prose chore: humanise hard-wrapped comments and prose",
+    "refs": "origin/humanise/20261214-112224"
+  },
+  {
+    "sha": "74768b141c356a5400884dc63b56bd86af8ae54f",
+    "short": "74768b1",
+    "parents": "a3a77acb95ca54acc8eef0d35e5c69d7dbf0e682",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-12T21:18:47+01:00",
+    "timestamp": 1797106727,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": ""
+  },
+  {
+    "sha": "a3a77acb95ca54acc8eef0d35e5c69d7dbf0e682",
+    "short": "a3a77ac",
+    "parents": "fd4c2b8615932f9b27057c7cefe2c1552420914e",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:53:58Z",
+    "timestamp": 1797105238,
+    "subject": "fix(security): resolve CodeQL alert #90",
+    "refs": ""
+  },
+  {
+    "sha": "acaf895b9f33c04c664521e5857251ee0289b55f",
+    "short": "acaf895",
+    "parents": "fd4c2b8615932f9b27057c7cefe2c1552420914e",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:53:58Z",
+    "timestamp": 1797105238,
+    "subject": "fix(security): resolve CodeQL alert #90",
+    "refs": "origin/fix/security-autofix-20261212-195334"
+  },
+  {
+    "sha": "fd4c2b8615932f9b27057c7cefe2c1552420914e",
+    "short": "fd4c2b8",
+    "parents": "b2388df027a9df6ea7621bf6022015a314a5b616",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:48:36Z",
+    "timestamp": 1797104916,
+    "subject": "fix(security): resolve CodeQL alert #88",
+    "refs": ""
+  },
+  {
+    "sha": "f7cb229980ca84c0bc844f4d29ed481ecf3a31ea",
+    "short": "f7cb229",
+    "parents": "b2388df027a9df6ea7621bf6022015a314a5b616",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:48:36Z",
+    "timestamp": 1797104916,
+    "subject": "fix(security): resolve CodeQL alert #88",
+    "refs": "origin/fix/security-autofix-20261212-194821"
+  },
+  {
+    "sha": "b2388df027a9df6ea7621bf6022015a314a5b616",
+    "short": "b2388df",
+    "parents": "3b45d4b46b89f080a9b32efc669b21c436434328",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:43:18Z",
+    "timestamp": 1797104598,
+    "subject": "fix(security): resolve CodeQL alert #87",
+    "refs": ""
+  },
+  {
+    "sha": "4d24e6a4955ec007e63800d72e79c677a597dd9f",
+    "short": "4d24e6a",
+    "parents": "3b45d4b46b89f080a9b32efc669b21c436434328",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:43:18Z",
+    "timestamp": 1797104598,
+    "subject": "fix(security): resolve CodeQL alert #87",
+    "refs": "origin/fix/security-autofix-20261212-194254"
+  },
+  {
+    "sha": "3b45d4b46b89f080a9b32efc669b21c436434328",
+    "short": "3b45d4b",
+    "parents": "f2fe5c493b9627fc93ad9442db8d3f35980367f4",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:37:35Z",
+    "timestamp": 1797104255,
+    "subject": "fix(security): resolve CodeQL alert #89",
+    "refs": ""
+  },
+  {
+    "sha": "acaac30d23061ebc4a13205c49c50d3996db2d23",
+    "short": "acaac30",
+    "parents": "f2fe5c493b9627fc93ad9442db8d3f35980367f4",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:37:35Z",
+    "timestamp": 1797104255,
+    "subject": "fix(security): resolve CodeQL alert #89",
+    "refs": "origin/fix/security-autofix-20261212-193731"
+  },
+  {
+    "sha": "f2fe5c493b9627fc93ad9442db8d3f35980367f4",
+    "short": "f2fe5c4",
+    "parents": "7bc7c343f3bb3dfb662a842338849bb6dfa8884b",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:16:54Z",
+    "timestamp": 1797103014,
+    "subject": "fix(security): resolve CodeQL alert #18",
+    "refs": ""
+  },
+  {
+    "sha": "ffb56f88fd2ca01b53e9beb66255cbe377209fa9",
+    "short": "ffb56f8",
+    "parents": "7bc7c343f3bb3dfb662a842338849bb6dfa8884b",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T19:16:54Z",
+    "timestamp": 1797103014,
+    "subject": "fix(security): resolve CodeQL alert #18",
+    "refs": "origin/fix/security-autofix-20261212-191636"
+  },
+  {
+    "sha": "7bc7c343f3bb3dfb662a842338849bb6dfa8884b",
+    "short": "7bc7c34",
+    "parents": "7ef27ab4568bd22525a3a583b65671a77d6cad53",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-12T19:41:23+01:00",
+    "timestamp": 1797100883,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": ""
+  },
+  {
+    "sha": "7ef27ab4568bd22525a3a583b65671a77d6cad53",
+    "short": "7ef27ab",
+    "parents": "b2ae6e123a2bb0c072d9af8d867489b0c70c43df",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T18:16:17Z",
+    "timestamp": 1797099377,
+    "subject": "fix(security): resolve CodeQL alert #22",
+    "refs": ""
+  },
+  {
+    "sha": "1686b3fd2de917b97a3c37f5d398fec16d7e4b2f",
+    "short": "1686b3f",
+    "parents": "b2ae6e123a2bb0c072d9af8d867489b0c70c43df",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T18:16:17Z",
+    "timestamp": 1797099377,
+    "subject": "fix(security): resolve CodeQL alert #22",
+    "refs": "origin/fix/security-autofix-20261212-181540"
+  },
+  {
+    "sha": "b2ae6e123a2bb0c072d9af8d867489b0c70c43df",
+    "short": "b2ae6e1",
+    "parents": "7c2708dbc4690c1bb75bf1f23ab905be170f7506",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T18:09:49Z",
+    "timestamp": 1797098989,
+    "subject": "fix(security): resolve CodeQL alert #46",
+    "refs": ""
+  },
+  {
+    "sha": "525a1e8557df94318ec839d3b2e4855c271f0cb9",
+    "short": "525a1e8",
+    "parents": "7c2708dbc4690c1bb75bf1f23ab905be170f7506",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T18:09:49Z",
+    "timestamp": 1797098989,
+    "subject": "fix(security): resolve CodeQL alert #46",
+    "refs": "origin/fix/security-autofix-20261212-180935"
+  },
+  {
+    "sha": "7c2708dbc4690c1bb75bf1f23ab905be170f7506",
+    "short": "7c2708d",
+    "parents": "e96e1ebfd9e70e6c208d15c6452641f432230548",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T18:02:34Z",
+    "timestamp": 1797098554,
+    "subject": "fix(security): resolve CodeQL alert #47",
+    "refs": ""
+  },
+  {
+    "sha": "31187d1727bc852288164d78bd5933f1d41140d2",
+    "short": "31187d1",
+    "parents": "e96e1ebfd9e70e6c208d15c6452641f432230548",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T18:02:34Z",
+    "timestamp": 1797098554,
+    "subject": "fix(security): resolve CodeQL alert #47",
+    "refs": "origin/fix/security-autofix-20261212-180220"
+  },
+  {
+    "sha": "e96e1ebfd9e70e6c208d15c6452641f432230548",
+    "short": "e96e1eb",
+    "parents": "d91f06f3cafc73b83a463bb4680f82b2e3f120ca",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:56:49Z",
+    "timestamp": 1797098209,
+    "subject": "fix(security): resolve CodeQL alert #20",
+    "refs": ""
+  },
+  {
+    "sha": "d91f06f3cafc73b83a463bb4680f82b2e3f120ca",
+    "short": "d91f06f",
+    "parents": "3e87380f60292a6d805522611f6b96a4e704f602",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:55:57Z",
+    "timestamp": 1797098157,
+    "subject": "fix(security): resolve CodeQL alert #35",
+    "refs": ""
+  },
+  {
+    "sha": "3e87380f60292a6d805522611f6b96a4e704f602",
+    "short": "3e87380",
+    "parents": "195f1fd461c73552b67a907286c858170d54f669",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:54:31Z",
+    "timestamp": 1797098071,
+    "subject": "fix(security): resolve CodeQL alert #48",
+    "refs": ""
+  },
+  {
+    "sha": "d3004aa9304c849f294936dee4d0492454a34869",
+    "short": "d3004aa",
+    "parents": "e5f21a8bcd2e8868e131e425969a6cbbf2e15c7f",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:56:49Z",
+    "timestamp": 1797098209,
+    "subject": "fix(security): resolve CodeQL alert #20",
+    "refs": "origin/fix/security-autofix-20261212-175418"
+  },
+  {
+    "sha": "e5f21a8bcd2e8868e131e425969a6cbbf2e15c7f",
+    "short": "e5f21a8",
+    "parents": "3b57b7a9ad36e4b6b9a508e70d121c6676ce74ea",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:55:57Z",
+    "timestamp": 1797098157,
+    "subject": "fix(security): resolve CodeQL alert #35",
+    "refs": ""
+  },
+  {
+    "sha": "3b57b7a9ad36e4b6b9a508e70d121c6676ce74ea",
+    "short": "3b57b7a",
+    "parents": "195f1fd461c73552b67a907286c858170d54f669",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:54:31Z",
+    "timestamp": 1797098071,
+    "subject": "fix(security): resolve CodeQL alert #48",
+    "refs": ""
+  },
+  {
+    "sha": "195f1fd461c73552b67a907286c858170d54f669",
+    "short": "195f1fd",
+    "parents": "3a1cd4fdab498172f2dd52b7c5d0794cb1b68d88",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:48:52Z",
+    "timestamp": 1797097732,
+    "subject": "fix(security): resolve CodeQL alert #21",
+    "refs": ""
+  },
+  {
+    "sha": "3a1cd4fdab498172f2dd52b7c5d0794cb1b68d88",
+    "short": "3a1cd4f",
+    "parents": "2f4f89947b953ac838a571c7dd6c81d05c928a96",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:47:23Z",
+    "timestamp": 1797097643,
+    "subject": "fix(security): resolve CodeQL alert #37",
+    "refs": ""
+  },
+  {
+    "sha": "2f4f89947b953ac838a571c7dd6c81d05c928a96",
+    "short": "2f4f899",
+    "parents": "4a1f6d9bf2c00a7b2632a5a77bbbb5c41c85f017",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:45:19Z",
+    "timestamp": 1797097519,
+    "subject": "fix(security): resolve CodeQL alert #49",
+    "refs": ""
+  },
+  {
+    "sha": "345e8bfcbc441da16c231322dab8d622a8a7799a",
+    "short": "345e8bf",
+    "parents": "ee4ff86e02a93cb0d1fbd96c94146fc0e7fd522e",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:48:52Z",
+    "timestamp": 1797097732,
+    "subject": "fix(security): resolve CodeQL alert #21",
+    "refs": "origin/fix/security-autofix-20261212-174454"
+  },
+  {
+    "sha": "ee4ff86e02a93cb0d1fbd96c94146fc0e7fd522e",
+    "short": "ee4ff86",
+    "parents": "0361222a9819dbed2838bdec6dfaa5f96117ebdc",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:47:23Z",
+    "timestamp": 1797097643,
+    "subject": "fix(security): resolve CodeQL alert #37",
+    "refs": ""
+  },
+  {
+    "sha": "0361222a9819dbed2838bdec6dfaa5f96117ebdc",
+    "short": "0361222",
+    "parents": "4a1f6d9bf2c00a7b2632a5a77bbbb5c41c85f017",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:45:19Z",
+    "timestamp": 1797097519,
+    "subject": "fix(security): resolve CodeQL alert #49",
+    "refs": ""
+  },
+  {
+    "sha": "4a1f6d9bf2c00a7b2632a5a77bbbb5c41c85f017",
+    "short": "4a1f6d9",
+    "parents": "50dd749acc91c480d59d697ea7826d5a3d2c18fe",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:40:02Z",
+    "timestamp": 1797097202,
+    "subject": "fix(security): resolve CodeQL alert #16",
+    "refs": ""
+  },
+  {
+    "sha": "50dd749acc91c480d59d697ea7826d5a3d2c18fe",
+    "short": "50dd749",
+    "parents": "87b6f4a85f48e99d1b8866555e689e7871ad5352",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:38:00Z",
+    "timestamp": 1797097080,
+    "subject": "fix(security): resolve CodeQL alert #28",
+    "refs": ""
+  },
+  {
+    "sha": "87b6f4a85f48e99d1b8866555e689e7871ad5352",
+    "short": "87b6f4a",
+    "parents": "61bb4a38bd1c869f6f56973a614e2b556e8dc649",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:36:13Z",
+    "timestamp": 1797096973,
+    "subject": "fix(security): resolve CodeQL alert #40",
+    "refs": ""
+  },
+  {
+    "sha": "61bb4a38bd1c869f6f56973a614e2b556e8dc649",
+    "short": "61bb4a3",
+    "parents": "51aa3b39767fd7e821e311139268bf72c4401bf9",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:35:48Z",
+    "timestamp": 1797096948,
+    "subject": "fix(security): resolve CodeQL alert #45",
+    "refs": ""
+  },
+  {
+    "sha": "51aa3b39767fd7e821e311139268bf72c4401bf9",
+    "short": "51aa3b3",
+    "parents": "5e79abf6b585ef75ccc99715319a30772e98c40e",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:33:17Z",
+    "timestamp": 1797096797,
+    "subject": "fix(security): resolve CodeQL alert #50",
+    "refs": ""
+  },
+  {
+    "sha": "5e79abf6b585ef75ccc99715319a30772e98c40e",
+    "short": "5e79abf",
+    "parents": "b93b7c5fd3a3141e8fa6a24fe770f33984540dc6",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:32:51Z",
+    "timestamp": 1797096771,
+    "subject": "fix(security): resolve CodeQL alert #86",
+    "refs": ""
+  },
+  {
+    "sha": "d351b7bbd7f18add8f651d2a59fa1431878105d6",
+    "short": "d351b7b",
+    "parents": "793162af5ff3f08b8e6de2b3b5980c7cfe7b3035",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:40:02Z",
+    "timestamp": 1797097202,
+    "subject": "fix(security): resolve CodeQL alert #16",
+    "refs": "origin/fix/security-autofix-20261212-173225"
+  },
+  {
+    "sha": "793162af5ff3f08b8e6de2b3b5980c7cfe7b3035",
+    "short": "793162a",
+    "parents": "6e8233b1962780cb8e112db512a005eec374052a",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:38:00Z",
+    "timestamp": 1797097080,
+    "subject": "fix(security): resolve CodeQL alert #28",
+    "refs": ""
+  },
+  {
+    "sha": "6e8233b1962780cb8e112db512a005eec374052a",
+    "short": "6e8233b",
+    "parents": "dcd19bcad7ccf6d7bf0dab1fc0188e188a70f8e4",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:36:13Z",
+    "timestamp": 1797096973,
+    "subject": "fix(security): resolve CodeQL alert #40",
+    "refs": ""
+  },
+  {
+    "sha": "dcd19bcad7ccf6d7bf0dab1fc0188e188a70f8e4",
+    "short": "dcd19bc",
+    "parents": "c5898e3ef82c0e477dae6158685c6ae123c544e0",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:35:48Z",
+    "timestamp": 1797096948,
+    "subject": "fix(security): resolve CodeQL alert #45",
+    "refs": ""
+  },
+  {
+    "sha": "c5898e3ef82c0e477dae6158685c6ae123c544e0",
+    "short": "c5898e3",
+    "parents": "e24cd1a381f8a5515893cedb673b95d03ad664d6",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:33:17Z",
+    "timestamp": 1797096797,
+    "subject": "fix(security): resolve CodeQL alert #50",
+    "refs": ""
+  },
+  {
+    "sha": "e24cd1a381f8a5515893cedb673b95d03ad664d6",
+    "short": "e24cd1a",
+    "parents": "b93b7c5fd3a3141e8fa6a24fe770f33984540dc6",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:32:51Z",
+    "timestamp": 1797096771,
+    "subject": "fix(security): resolve CodeQL alert #86",
+    "refs": ""
+  },
+  {
+    "sha": "b93b7c5fd3a3141e8fa6a24fe770f33984540dc6",
+    "short": "b93b7c5",
+    "parents": "0171c024e609f8cc168f078b2e62549d108eaac6",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:27:28Z",
+    "timestamp": 1797096448,
+    "subject": "fix(security): resolve CodeQL alert #17",
+    "refs": ""
+  },
+  {
+    "sha": "0171c024e609f8cc168f078b2e62549d108eaac6",
+    "short": "0171c02",
+    "parents": "d4e3ef6968e77cbe9d0dbc106192f843c0539d2b",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:26:39Z",
+    "timestamp": 1797096399,
+    "subject": "fix(security): resolve CodeQL alert #19",
+    "refs": ""
+  },
+  {
+    "sha": "d4e3ef6968e77cbe9d0dbc106192f843c0539d2b",
+    "short": "d4e3ef6",
+    "parents": "9c1612b6ba8fa5b551769f9f1cdc71b69f98d3f8",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:23:22Z",
+    "timestamp": 1797096202,
+    "subject": "fix(security): resolve CodeQL alert #31",
+    "refs": ""
+  },
+  {
+    "sha": "9c1612b6ba8fa5b551769f9f1cdc71b69f98d3f8",
+    "short": "9c1612b",
+    "parents": "68f3236cc7ad4757c69807a916b96fa35eb1a0b9",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:21:24Z",
+    "timestamp": 1797096084,
+    "subject": "fix(security): resolve CodeQL alert #41",
+    "refs": ""
+  },
+  {
+    "sha": "68f3236cc7ad4757c69807a916b96fa35eb1a0b9",
+    "short": "68f3236",
+    "parents": "6b6ec4dde31f716c16b0f709224e5ef0e4300a93",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:18:34Z",
+    "timestamp": 1797095914,
+    "subject": "fix(security): resolve CodeQL alert #51",
+    "refs": ""
+  },
+  {
+    "sha": "6b6ec4dde31f716c16b0f709224e5ef0e4300a93",
+    "short": "6b6ec4d",
+    "parents": "8531299f3ee43bffdaba3ee61be97ca55d1c16d3",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:17:44Z",
+    "timestamp": 1797095864,
+    "subject": "fix(security): resolve CodeQL alert #67",
+    "refs": ""
+  },
+  {
+    "sha": "2b44234374d5f55ffdc1f85a0d06c1ed973dd26c",
+    "short": "2b44234",
+    "parents": "d4b876fd58bf68abb322b7c78b1665fad55b1d13",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:27:28Z",
+    "timestamp": 1797096448,
+    "subject": "fix(security): resolve CodeQL alert #17",
+    "refs": "origin/fix/security-autofix-20261212-171731"
+  },
+  {
+    "sha": "d4b876fd58bf68abb322b7c78b1665fad55b1d13",
+    "short": "d4b876f",
+    "parents": "a9d783a2b59fc84326f76734297c0dc003ad6361",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:26:39Z",
+    "timestamp": 1797096399,
+    "subject": "fix(security): resolve CodeQL alert #19",
+    "refs": ""
+  },
+  {
+    "sha": "a9d783a2b59fc84326f76734297c0dc003ad6361",
+    "short": "a9d783a",
+    "parents": "00321ff98a68044eccc937966903206b38d67548",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:23:22Z",
+    "timestamp": 1797096202,
+    "subject": "fix(security): resolve CodeQL alert #31",
+    "refs": ""
+  },
+  {
+    "sha": "00321ff98a68044eccc937966903206b38d67548",
+    "short": "00321ff",
+    "parents": "10927e021fc10ed9ef8f48acde7a7c447a1dc6f3",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:21:24Z",
+    "timestamp": 1797096084,
+    "subject": "fix(security): resolve CodeQL alert #41",
+    "refs": ""
+  },
+  {
+    "sha": "10927e021fc10ed9ef8f48acde7a7c447a1dc6f3",
+    "short": "10927e0",
+    "parents": "30a2100a15c15cbe69988fef44c74d6aa33c7268",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:18:34Z",
+    "timestamp": 1797095914,
+    "subject": "fix(security): resolve CodeQL alert #51",
+    "refs": ""
+  },
+  {
+    "sha": "30a2100a15c15cbe69988fef44c74d6aa33c7268",
+    "short": "30a2100",
+    "parents": "8531299f3ee43bffdaba3ee61be97ca55d1c16d3",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:17:44Z",
+    "timestamp": 1797095864,
+    "subject": "fix(security): resolve CodeQL alert #67",
+    "refs": ""
+  },
+  {
+    "sha": "8531299f3ee43bffdaba3ee61be97ca55d1c16d3",
+    "short": "8531299",
+    "parents": "64ff6777b341bf0c7458072baef57657c8d6fbc7",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:10:39Z",
+    "timestamp": 1797095439,
+    "subject": "fix(security): resolve CodeQL alert #29",
+    "refs": ""
+  },
+  {
+    "sha": "64ff6777b341bf0c7458072baef57657c8d6fbc7",
+    "short": "64ff677",
+    "parents": "b200b5b344745deebab3c61a898d27a83c6b1e01",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:09:28Z",
+    "timestamp": 1797095368,
+    "subject": "fix(security): resolve CodeQL alert #32",
+    "refs": ""
+  },
+  {
+    "sha": "b200b5b344745deebab3c61a898d27a83c6b1e01",
+    "short": "b200b5b",
+    "parents": "7d03c26f7fb499bd31ec8b437d9c85613a62da6a",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:08:18Z",
+    "timestamp": 1797095298,
+    "subject": "fix(security): resolve CodeQL alert #36",
+    "refs": ""
+  },
+  {
+    "sha": "7d03c26f7fb499bd31ec8b437d9c85613a62da6a",
+    "short": "7d03c26",
+    "parents": "e412882cad679c311ebd185a8673187d3e56b2c2",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:05:29Z",
+    "timestamp": 1797095129,
+    "subject": "fix(security): resolve CodeQL alert #42",
+    "refs": ""
+  },
+  {
+    "sha": "e412882cad679c311ebd185a8673187d3e56b2c2",
+    "short": "e412882",
+    "parents": "e233c2b5361add992f486541afd7bfd91dfbdf41",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:00:11Z",
+    "timestamp": 1797094811,
+    "subject": "fix(security): resolve CodeQL alert #52",
+    "refs": ""
+  },
+  {
+    "sha": "e233c2b5361add992f486541afd7bfd91dfbdf41",
+    "short": "e233c2b",
+    "parents": "8a1b51b46d080c8a2f095d599a7e98063a184d0d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:58:57Z",
+    "timestamp": 1797094737,
+    "subject": "fix(security): resolve CodeQL alert #68",
+    "refs": ""
+  },
+  {
+    "sha": "3516862cb63fe076d93f3f09fe679ca512ad611f",
+    "short": "3516862",
+    "parents": "916f531f1b9e205c076d863014395b47e4102011",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:10:39Z",
+    "timestamp": 1797095439,
+    "subject": "fix(security): resolve CodeQL alert #29",
+    "refs": "origin/fix/security-autofix-20261212-165833"
+  },
+  {
+    "sha": "916f531f1b9e205c076d863014395b47e4102011",
+    "short": "916f531",
+    "parents": "323c1a581eaf253c9b9fe7cc0eab2c9ad72800e2",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:09:28Z",
+    "timestamp": 1797095368,
+    "subject": "fix(security): resolve CodeQL alert #32",
+    "refs": ""
+  },
+  {
+    "sha": "323c1a581eaf253c9b9fe7cc0eab2c9ad72800e2",
+    "short": "323c1a5",
+    "parents": "3a19bd195f27dc9120922e8a4c77fe56060c6a66",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:08:18Z",
+    "timestamp": 1797095298,
+    "subject": "fix(security): resolve CodeQL alert #36",
+    "refs": ""
+  },
+  {
+    "sha": "3a19bd195f27dc9120922e8a4c77fe56060c6a66",
+    "short": "3a19bd1",
+    "parents": "30a879a906900e5fe2d9add8340c0e5b45e2cbe8",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:05:29Z",
+    "timestamp": 1797095129,
+    "subject": "fix(security): resolve CodeQL alert #42",
+    "refs": ""
+  },
+  {
+    "sha": "30a879a906900e5fe2d9add8340c0e5b45e2cbe8",
+    "short": "30a879a",
+    "parents": "0730996f75c1f16dec9236f0ea2e00f48e7381bd",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T17:00:11Z",
+    "timestamp": 1797094811,
+    "subject": "fix(security): resolve CodeQL alert #52",
+    "refs": ""
+  },
+  {
+    "sha": "0730996f75c1f16dec9236f0ea2e00f48e7381bd",
+    "short": "0730996",
+    "parents": "8a1b51b46d080c8a2f095d599a7e98063a184d0d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:58:57Z",
+    "timestamp": 1797094737,
+    "subject": "fix(security): resolve CodeQL alert #68",
+    "refs": ""
+  },
+  {
+    "sha": "8a1b51b46d080c8a2f095d599a7e98063a184d0d",
+    "short": "8a1b51b",
+    "parents": "7295b739f13964174b63b9a397c558d0e7b0a2da",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:53:21Z",
+    "timestamp": 1797094401,
+    "subject": "fix(security): resolve CodeQL alert #33",
+    "refs": ""
+  },
+  {
+    "sha": "7295b739f13964174b63b9a397c558d0e7b0a2da",
+    "short": "7295b73",
+    "parents": "6133af48220e3f26667ebda2e9842191ba934242",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:52:45Z",
+    "timestamp": 1797094365,
+    "subject": "fix(security): resolve CodeQL alert #34",
+    "refs": ""
+  },
+  {
+    "sha": "6133af48220e3f26667ebda2e9842191ba934242",
+    "short": "6133af4",
+    "parents": "937415311742063720059f1a9bd226f8f03f9762",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:50:36Z",
+    "timestamp": 1797094236,
+    "subject": "fix(security): resolve CodeQL alert #38",
+    "refs": ""
+  },
+  {
+    "sha": "937415311742063720059f1a9bd226f8f03f9762",
+    "short": "9374153",
+    "parents": "ef3e9a2d93bf879b341da83d84188d3c9b34776d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:48:24Z",
+    "timestamp": 1797094104,
+    "subject": "fix(security): resolve CodeQL alert #44",
+    "refs": ""
+  },
+  {
+    "sha": "ef3e9a2d93bf879b341da83d84188d3c9b34776d",
+    "short": "ef3e9a2",
+    "parents": "a8cfef3e87d1731227a707526abf65f486c71eed",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:44:05Z",
+    "timestamp": 1797093845,
+    "subject": "fix(security): resolve CodeQL alert #53",
+    "refs": ""
+  },
+  {
+    "sha": "a8cfef3e87d1731227a707526abf65f486c71eed",
+    "short": "a8cfef3",
+    "parents": "db7d5e62880c621e246c3af1a05fa0479f76a1b9",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:41:24Z",
+    "timestamp": 1797093684,
+    "subject": "fix(security): resolve CodeQL alert #70",
+    "refs": ""
+  },
+  {
+    "sha": "a79197d0612886878d253aebbabf7afde7a00bbc",
+    "short": "a79197d",
+    "parents": "c12e9e03a35d245c10dee9f1d0b891c7edcdaf3d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:53:21Z",
+    "timestamp": 1797094401,
+    "subject": "fix(security): resolve CodeQL alert #33",
+    "refs": "origin/fix/security-autofix-20261212-164100"
+  },
+  {
+    "sha": "c12e9e03a35d245c10dee9f1d0b891c7edcdaf3d",
+    "short": "c12e9e0",
+    "parents": "a46dba329f9fd3f6d2061ac2669f6ada94c3b7a7",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:52:45Z",
+    "timestamp": 1797094365,
+    "subject": "fix(security): resolve CodeQL alert #34",
+    "refs": ""
+  },
+  {
+    "sha": "a46dba329f9fd3f6d2061ac2669f6ada94c3b7a7",
+    "short": "a46dba3",
+    "parents": "2e8623d93a235976f72821c4aec5ae0bc9eae10b",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:50:36Z",
+    "timestamp": 1797094236,
+    "subject": "fix(security): resolve CodeQL alert #38",
+    "refs": ""
+  },
+  {
+    "sha": "2e8623d93a235976f72821c4aec5ae0bc9eae10b",
+    "short": "2e8623d",
+    "parents": "0aeea693bd22808f47f5e41b658b4bea36b74f54",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:48:24Z",
+    "timestamp": 1797094104,
+    "subject": "fix(security): resolve CodeQL alert #44",
+    "refs": ""
+  },
+  {
+    "sha": "0aeea693bd22808f47f5e41b658b4bea36b74f54",
+    "short": "0aeea69",
+    "parents": "fe7e6cec697a7ff331066ae0ada9b906f2b2d49d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:44:05Z",
+    "timestamp": 1797093845,
+    "subject": "fix(security): resolve CodeQL alert #53",
+    "refs": ""
+  },
+  {
+    "sha": "fe7e6cec697a7ff331066ae0ada9b906f2b2d49d",
+    "short": "fe7e6ce",
+    "parents": "db7d5e62880c621e246c3af1a05fa0479f76a1b9",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:41:24Z",
+    "timestamp": 1797093684,
+    "subject": "fix(security): resolve CodeQL alert #70",
+    "refs": ""
+  },
+  {
+    "sha": "db7d5e62880c621e246c3af1a05fa0479f76a1b9",
+    "short": "db7d5e6",
+    "parents": "d46c562a0f1dffaf83a07bcec7f88f218b47cacd",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:35:23Z",
+    "timestamp": 1797093323,
+    "subject": "fix(security): resolve CodeQL alert #39",
+    "refs": ""
+  },
+  {
+    "sha": "d46c562a0f1dffaf83a07bcec7f88f218b47cacd",
+    "short": "d46c562",
+    "parents": "2166911b347a1c9fe3cefc5f869837b275322da5",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:32:10Z",
+    "timestamp": 1797093130,
+    "subject": "fix(security): resolve CodeQL alert #54",
+    "refs": ""
+  },
+  {
+    "sha": "2166911b347a1c9fe3cefc5f869837b275322da5",
+    "short": "2166911",
+    "parents": "8f89b2d6ed28ab5e87b5349286345d561d98414f",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:32:06Z",
+    "timestamp": 1797093126,
+    "subject": "fix(security): resolve CodeQL alert #57",
+    "refs": ""
+  },
+  {
+    "sha": "8f89b2d6ed28ab5e87b5349286345d561d98414f",
+    "short": "8f89b2d",
+    "parents": "2e7ebf60042b27a82caae3656f253fc1cbcfb0bc",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:32:01Z",
+    "timestamp": 1797093121,
+    "subject": "fix(security): resolve CodeQL alert #61",
+    "refs": ""
+  },
+  {
+    "sha": "2e7ebf60042b27a82caae3656f253fc1cbcfb0bc",
+    "short": "2e7ebf6",
+    "parents": "0f4c3ec63ad3a72458d31c944e74fc88d2a84e51",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:30:55Z",
+    "timestamp": 1797093055,
+    "subject": "fix(security): resolve CodeQL alert #71",
+    "refs": ""
+  },
+  {
+    "sha": "3097d4e1954a174b7628274e2e63687c362c75a0",
+    "short": "3097d4e",
+    "parents": "41c7e3db54aa85d3dbb57f91d965afcffc59aee7",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:35:23Z",
+    "timestamp": 1797093323,
+    "subject": "fix(security): resolve CodeQL alert #39",
+    "refs": "origin/fix/security-autofix-20261212-163053"
+  },
+  {
+    "sha": "41c7e3db54aa85d3dbb57f91d965afcffc59aee7",
+    "short": "41c7e3d",
+    "parents": "b6f9b2694494d7775b669b50e6809880ce098c61",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:32:10Z",
+    "timestamp": 1797093130,
+    "subject": "fix(security): resolve CodeQL alert #54",
+    "refs": ""
+  },
+  {
+    "sha": "b6f9b2694494d7775b669b50e6809880ce098c61",
+    "short": "b6f9b26",
+    "parents": "1a37e4fd4fcf7e8770e59b49e23cdadb71337499",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:32:06Z",
+    "timestamp": 1797093126,
+    "subject": "fix(security): resolve CodeQL alert #57",
+    "refs": ""
+  },
+  {
+    "sha": "1a37e4fd4fcf7e8770e59b49e23cdadb71337499",
+    "short": "1a37e4f",
+    "parents": "6f1b7c17f3a3bc028edb698b13930bd1471bbb8b",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:32:01Z",
+    "timestamp": 1797093121,
+    "subject": "fix(security): resolve CodeQL alert #61",
+    "refs": ""
+  },
+  {
+    "sha": "6f1b7c17f3a3bc028edb698b13930bd1471bbb8b",
+    "short": "6f1b7c1",
+    "parents": "0f4c3ec63ad3a72458d31c944e74fc88d2a84e51",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:30:55Z",
+    "timestamp": 1797093055,
+    "subject": "fix(security): resolve CodeQL alert #71",
+    "refs": ""
+  },
+  {
+    "sha": "0f4c3ec63ad3a72458d31c944e74fc88d2a84e51",
+    "short": "0f4c3ec",
+    "parents": "bfdf28aa9b437c8b10de32666eb15753a0acab3e",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-12T17:26:31+01:00",
+    "timestamp": 1797092791,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": ""
+  },
+  {
+    "sha": "bfdf28aa9b437c8b10de32666eb15753a0acab3e",
+    "short": "bfdf28a",
+    "parents": "c9508a15fa2d8ff53b03cfb6063d5b16ed146525",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:17:33Z",
+    "timestamp": 1797092253,
+    "subject": "fix(security): resolve CodeQL alert #55",
+    "refs": ""
+  },
+  {
+    "sha": "c9508a15fa2d8ff53b03cfb6063d5b16ed146525",
+    "short": "c9508a1",
+    "parents": "97dfb3592c2c9986084ced42fa4be5ec00cbab92",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:17:19Z",
+    "timestamp": 1797092239,
+    "subject": "fix(security): resolve CodeQL alert #56",
+    "refs": ""
+  },
+  {
+    "sha": "97dfb3592c2c9986084ced42fa4be5ec00cbab92",
+    "short": "97dfb35",
+    "parents": "b12fd79370936efe49f1f83b8a7a99b8ec0bf8a6",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:16:43Z",
+    "timestamp": 1797092203,
+    "subject": "fix(security): resolve CodeQL alert #58",
+    "refs": ""
+  },
+  {
+    "sha": "b12fd79370936efe49f1f83b8a7a99b8ec0bf8a6",
+    "short": "b12fd79",
+    "parents": "e5203adc7df7f8a109f3894f6792264d300cf3d2",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:16:29Z",
+    "timestamp": 1797092189,
+    "subject": "fix(security): resolve CodeQL alert #59",
+    "refs": ""
+  },
+  {
+    "sha": "e5203adc7df7f8a109f3894f6792264d300cf3d2",
+    "short": "e5203ad",
+    "parents": "a863f0e04e3adb72c37c6286459764c34759c4f3",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:15:43Z",
+    "timestamp": 1797092143,
+    "subject": "fix(security): resolve CodeQL alert #65",
+    "refs": ""
+  },
+  {
+    "sha": "a863f0e04e3adb72c37c6286459764c34759c4f3",
+    "short": "a863f0e",
+    "parents": "8d41eafb94a13885246c63c938b910e40c19acfa",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:14:23Z",
+    "timestamp": 1797092063,
+    "subject": "fix(security): resolve CodeQL alert #72",
+    "refs": ""
+  },
+  {
+    "sha": "8d41eafb94a13885246c63c938b910e40c19acfa",
+    "short": "8d41eaf",
+    "parents": "54cd293f4268fcbe2c435ad3b76de6d1ac2e7bcd",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:11:20Z",
+    "timestamp": 1797091880,
+    "subject": "fix(security): resolve CodeQL alert #81",
+    "refs": ""
+  },
+  {
+    "sha": "d7aef9914c8f8f6f2030670501b70eb9d6979398",
+    "short": "d7aef99",
+    "parents": "0bdb30034bb1f9e512b3775724d9222c1132ebaf",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:17:33Z",
+    "timestamp": 1797092253,
+    "subject": "fix(security): resolve CodeQL alert #55",
+    "refs": "origin/fix/security-autofix-20261212-161046"
+  },
+  {
+    "sha": "0bdb30034bb1f9e512b3775724d9222c1132ebaf",
+    "short": "0bdb300",
+    "parents": "affef3ba68271f9f3d88b8263b32955ffe6e18d8",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:17:19Z",
+    "timestamp": 1797092239,
+    "subject": "fix(security): resolve CodeQL alert #56",
+    "refs": ""
+  },
+  {
+    "sha": "affef3ba68271f9f3d88b8263b32955ffe6e18d8",
+    "short": "affef3b",
+    "parents": "ebe5d1a6a2611e467c85b01794ba4a42f20b14a1",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:16:43Z",
+    "timestamp": 1797092203,
+    "subject": "fix(security): resolve CodeQL alert #58",
+    "refs": ""
+  },
+  {
+    "sha": "ebe5d1a6a2611e467c85b01794ba4a42f20b14a1",
+    "short": "ebe5d1a",
+    "parents": "d86b5defad396d3eed79e6097693a3827d61eff2",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:16:29Z",
+    "timestamp": 1797092189,
+    "subject": "fix(security): resolve CodeQL alert #59",
+    "refs": ""
+  },
+  {
+    "sha": "d86b5defad396d3eed79e6097693a3827d61eff2",
+    "short": "d86b5de",
+    "parents": "18b068d016131f0c9755f8c3d7d807bdf7469cce",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:15:43Z",
+    "timestamp": 1797092143,
+    "subject": "fix(security): resolve CodeQL alert #65",
+    "refs": ""
+  },
+  {
+    "sha": "18b068d016131f0c9755f8c3d7d807bdf7469cce",
+    "short": "18b068d",
+    "parents": "66434c98a2eb262c4f35b2834682871733efbed3",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:14:23Z",
+    "timestamp": 1797092063,
+    "subject": "fix(security): resolve CodeQL alert #72",
+    "refs": ""
+  },
+  {
+    "sha": "66434c98a2eb262c4f35b2834682871733efbed3",
+    "short": "66434c9",
+    "parents": "54cd293f4268fcbe2c435ad3b76de6d1ac2e7bcd",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:11:20Z",
+    "timestamp": 1797091880,
+    "subject": "fix(security): resolve CodeQL alert #81",
+    "refs": ""
+  },
+  {
+    "sha": "54cd293f4268fcbe2c435ad3b76de6d1ac2e7bcd",
+    "short": "54cd293",
+    "parents": "371ae3662797b146dcc2dbfe4c7ffc95417a9b1d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:06:10Z",
+    "timestamp": 1797091570,
+    "subject": "fix(security): resolve CodeQL alert #60",
+    "refs": ""
+  },
+  {
+    "sha": "371ae3662797b146dcc2dbfe4c7ffc95417a9b1d",
+    "short": "371ae36",
+    "parents": "fb5bd54ff785a43dedcee71d1bc890e94e5feced",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:05:43Z",
+    "timestamp": 1797091543,
+    "subject": "fix(security): resolve CodeQL alert #62",
+    "refs": ""
+  },
+  {
+    "sha": "fb5bd54ff785a43dedcee71d1bc890e94e5feced",
+    "short": "fb5bd54",
+    "parents": "c2fd1dfce62f6d44f9362bf18746e93704dd42c4",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:05:17Z",
+    "timestamp": 1797091517,
+    "subject": "fix(security): resolve CodeQL alert #64",
+    "refs": ""
+  },
+  {
+    "sha": "c2fd1dfce62f6d44f9362bf18746e93704dd42c4",
+    "short": "c2fd1df",
+    "parents": "e0d2ccc157831def99ea03abe10ace8ea4b89fba",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:03:44Z",
+    "timestamp": 1797091424,
+    "subject": "fix(security): resolve CodeQL alert #69",
+    "refs": ""
+  },
+  {
+    "sha": "e0d2ccc157831def99ea03abe10ace8ea4b89fba",
+    "short": "e0d2ccc",
+    "parents": "c27bd46a5c977d2818b06dd7ff39f1d8245209f8",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:03:29Z",
+    "timestamp": 1797091409,
+    "subject": "fix(security): resolve CodeQL alert #73",
+    "refs": ""
+  },
+  {
+    "sha": "c27bd46a5c977d2818b06dd7ff39f1d8245209f8",
+    "short": "c27bd46",
+    "parents": "9a691881849572a353a42aa6e51040721c3ce5bf",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:01:31Z",
+    "timestamp": 1797091291,
+    "subject": "fix(security): resolve CodeQL alert #83",
+    "refs": ""
+  },
+  {
+    "sha": "9a691881849572a353a42aa6e51040721c3ce5bf",
+    "short": "9a69188",
+    "parents": "e4bcbb6ba599470573acf27805f6734c3b1baf62",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:01:25Z",
+    "timestamp": 1797091285,
+    "subject": "fix(security): resolve CodeQL alert #84",
+    "refs": ""
+  },
+  {
+    "sha": "e5165abd2c768ff1b278b3a47c0d4d56033b76c4",
+    "short": "e5165ab",
+    "parents": "163224a9b9354ac2638048e065d2fd4db469ee97",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:06:10Z",
+    "timestamp": 1797091570,
+    "subject": "fix(security): resolve CodeQL alert #60",
+    "refs": "origin/fix/security-autofix-20261212-160121"
+  },
+  {
+    "sha": "163224a9b9354ac2638048e065d2fd4db469ee97",
+    "short": "163224a",
+    "parents": "dd0605a2b17b436d72615744542cf9a843bb3dfc",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:05:43Z",
+    "timestamp": 1797091543,
+    "subject": "fix(security): resolve CodeQL alert #62",
+    "refs": ""
+  },
+  {
+    "sha": "dd0605a2b17b436d72615744542cf9a843bb3dfc",
+    "short": "dd0605a",
+    "parents": "f709d56f885b9beff87e3ecd9c146e6cf89bcfd5",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:05:17Z",
+    "timestamp": 1797091517,
+    "subject": "fix(security): resolve CodeQL alert #64",
+    "refs": ""
+  },
+  {
+    "sha": "f709d56f885b9beff87e3ecd9c146e6cf89bcfd5",
+    "short": "f709d56",
+    "parents": "b356840a4c6d464228f4735a09cc7eb285631a47",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:03:44Z",
+    "timestamp": 1797091424,
+    "subject": "fix(security): resolve CodeQL alert #69",
+    "refs": ""
+  },
+  {
+    "sha": "b356840a4c6d464228f4735a09cc7eb285631a47",
+    "short": "b356840",
+    "parents": "8210d8d070cde0304da9dd91de194872e9d6011d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:03:29Z",
+    "timestamp": 1797091409,
+    "subject": "fix(security): resolve CodeQL alert #73",
+    "refs": ""
+  },
+  {
+    "sha": "8210d8d070cde0304da9dd91de194872e9d6011d",
+    "short": "8210d8d",
+    "parents": "8db064d8896f820e9c67563bcc9323b5e47b82ba",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:01:31Z",
+    "timestamp": 1797091291,
+    "subject": "fix(security): resolve CodeQL alert #83",
+    "refs": ""
+  },
+  {
+    "sha": "8db064d8896f820e9c67563bcc9323b5e47b82ba",
+    "short": "8db064d",
+    "parents": "e4bcbb6ba599470573acf27805f6734c3b1baf62",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T16:01:25Z",
+    "timestamp": 1797091285,
+    "subject": "fix(security): resolve CodeQL alert #84",
+    "refs": ""
+  },
+  {
+    "sha": "21e482c9a571eeddf44fd5ebb937a30bbb65921e",
+    "short": "21e482c",
+    "parents": "803539d55fb0f0a412ec92a1577a2ea60c4e25df",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T15:57:53Z",
+    "timestamp": 1797091073,
+    "subject": "fix(security): resolve CodeQL alert #72",
+    "refs": "origin/fix/security-autofix-20261212-155134"
+  },
+  {
+    "sha": "803539d55fb0f0a412ec92a1577a2ea60c4e25df",
+    "short": "803539d",
+    "parents": "b777682b5b6f6e400de5d1e35eda57c444b1d0a9",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T15:57:38Z",
+    "timestamp": 1797091058,
+    "subject": "fix(security): resolve CodeQL alert #73",
+    "refs": ""
+  },
+  {
+    "sha": "b777682b5b6f6e400de5d1e35eda57c444b1d0a9",
+    "short": "b777682",
+    "parents": "b680d62ddc182222081e2d76b3f48c450c9d1242",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T15:54:51Z",
+    "timestamp": 1797090891,
+    "subject": "fix(security): resolve CodeQL alert #83",
+    "refs": ""
+  },
+  {
+    "sha": "b680d62ddc182222081e2d76b3f48c450c9d1242",
+    "short": "b680d62",
+    "parents": "e4bcbb6ba599470573acf27805f6734c3b1baf62",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T15:54:25Z",
+    "timestamp": 1797090865,
+    "subject": "fix(security): resolve CodeQL alert #84",
+    "refs": ""
+  },
+  {
+    "sha": "e4bcbb6ba599470573acf27805f6734c3b1baf62",
+    "short": "e4bcbb6",
+    "parents": "57a3fe6e8d4ef3790f831f095f98a9c7ae6ef223",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-12T16:48:55+01:00",
+    "timestamp": 1797090535,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": ""
+  },
+  {
+    "sha": "57a3fe6e8d4ef3790f831f095f98a9c7ae6ef223",
+    "short": "57a3fe6",
+    "parents": "0a9f057a1f3cf68624672e5f0cfea204fdd18288",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T14:27:03Z",
+    "timestamp": 1797085623,
+    "subject": "fix(security): resolve CodeQL alert #24",
+    "refs": ""
+  },
+  {
+    "sha": "5d559edee62be3c5e18a529275861e2398f07453",
+    "short": "5d559ed",
+    "parents": "0a9f057a1f3cf68624672e5f0cfea204fdd18288",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T14:27:03Z",
+    "timestamp": 1797085623,
+    "subject": "fix(security): resolve CodeQL alert #24",
+    "refs": "origin/fix/security-autofix-20261212-142629"
+  },
+  {
+    "sha": "0a9f057a1f3cf68624672e5f0cfea204fdd18288",
+    "short": "0a9f057",
+    "parents": "9c4cd5befe90e6801f9fd470bc62953f2640015d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T14:22:05Z",
+    "timestamp": 1797085325,
+    "subject": "fix(security): resolve CodeQL alert #25",
+    "refs": ""
+  },
+  {
+    "sha": "2cf2fa2f9f187308a93de4955948b5d6ab7fc0b5",
+    "short": "2cf2fa2",
+    "parents": "9c4cd5befe90e6801f9fd470bc62953f2640015d",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T14:22:05Z",
+    "timestamp": 1797085325,
+    "subject": "fix(security): resolve CodeQL alert #25",
+    "refs": "origin/fix/security-autofix-20261212-142140"
+  },
+  {
+    "sha": "9c4cd5befe90e6801f9fd470bc62953f2640015d",
+    "short": "9c4cd5b",
+    "parents": "d6c1b37665ce4d628aa2f5cbad5cb1e3bc0f2402",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T14:17:33Z",
+    "timestamp": 1797085053,
+    "subject": "fix(security): resolve CodeQL alert #23",
+    "refs": ""
+  },
+  {
+    "sha": "d6c1b37665ce4d628aa2f5cbad5cb1e3bc0f2402",
+    "short": "d6c1b37",
+    "parents": "15fec3b397140edc2c65f1ffca4411e1ea7b001c",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T14:16:23Z",
+    "timestamp": 1797084983,
+    "subject": "fix(security): resolve CodeQL alert #27",
+    "refs": ""
+  },
+  {
+    "sha": "fbfe6b9ab37370261e0199415a686519249e53d9",
+    "short": "fbfe6b9",
+    "parents": "8591824cca3ac0dc9d3de44c61fb57a35e360069",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T14:17:33Z",
+    "timestamp": 1797085053,
+    "subject": "fix(security): resolve CodeQL alert #23",
+    "refs": "origin/fix/security-autofix-20261212-141610"
+  },
+  {
+    "sha": "8591824cca3ac0dc9d3de44c61fb57a35e360069",
+    "short": "8591824",
+    "parents": "15fec3b397140edc2c65f1ffca4411e1ea7b001c",
+    "author": "xaostech-security[bot]",
+    "email": "257152626+xaostech-security[bot]@users.noreply.github.com",
+    "date": "2026-12-12T14:16:23Z",
+    "timestamp": 1797084983,
+    "subject": "fix(security): resolve CodeQL alert #27",
+    "refs": ""
+  },
+  {
+    "sha": "b79496bba2d7880b8e529da8d2b59dc6665d1421",
+    "short": "b79496b",
+    "parents": "3538c7dd68176f797f16344221bb8bacab19b982",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-10T11:57:25+01:00",
+    "timestamp": 1796900245,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": "origin/fix/copilot-autofix-27, origin/fix/copilot-autofix-26, origin/fix/copilot-autofix-25, origin/fix/copilot-autofix-24, origin/fix/copilot-autofix-23"
+  },
+  {
+    "sha": "15fec3b397140edc2c65f1ffca4411e1ea7b001c",
+    "short": "15fec3b",
+    "parents": "3538c7dd68176f797f16344221bb8bacab19b982",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-12-10T11:57:25+01:00",
+    "timestamp": 1796900245,
+    "subject": "chore(dc-init): load workflows,actions,docs",
+    "refs": ""
+  },
+  {
+    "sha": "3538c7dd68176f797f16344221bb8bacab19b982",
+    "short": "3538c7d",
+    "parents": "05fc08956658a7b5ac00ab7fc8c8fd2ede34275f",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-09T00:27:32Z",
+    "timestamp": 1796776052,
+    "subject": "chore(workflows): update source-resolved action dependencies",
+    "refs": ""
+  },
+  {
+    "sha": "25367cba4286ce1b7e18bbdef29c463ff0cc2258",
+    "short": "25367cb",
+    "parents": "05fc08956658a7b5ac00ab7fc8c8fd2ede34275f",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-09T00:27:32Z",
+    "timestamp": 1796776052,
+    "subject": "chore(workflows): update source-resolved action dependencies",
+    "refs": "origin/chore/update-actions-20261209-002732"
+  },
+  {
+    "sha": "4615250631fb0782cf99e5937735a673bf1bf7df",
+    "short": "4615250",
+    "parents": "af7eae0c15f9d305899c1e053a2f49a4ddd599b5",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-12-08T23:40:48Z",
+    "timestamp": 1796773248,
+    "subject": "chore(workflows): update source-resolved action dependencies",
+    "refs": "origin/chore/update-actions-20261208-234048"
+  },
+  {
+    "sha": "05fc08956658a7b5ac00ab7fc8c8fd2ede34275f",
+    "short": "05fc089",
+    "parents": "f826ae1bc5b02febda7c005537918f2f2eed304b",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-11-13T04:29:10+01:00",
+    "timestamp": 1794540550,
+    "subject": "chore(dc-init): update workflows,actions,docs",
+    "refs": ""
+  },
+  {
+    "sha": "af7eae0c15f9d305899c1e053a2f49a4ddd599b5",
+    "short": "af7eae0",
+    "parents": "f826ae1bc5b02febda7c005537918f2f2eed304b",
+    "author": "xaoscience",
+    "email": "69734795+xaoscience@users.noreply.github.com",
+    "date": "2026-11-13T04:29:10+01:00",
+    "timestamp": 1794540550,
+    "subject": "chore(dc-init): update workflows,actions,docs",
+    "refs": ""
+  },
+  {
+    "sha": "f826ae1bc5b02febda7c005537918f2f2eed304b",
+    "short": "f826ae1",
+    "parents": "2eb5aa570948df192104ae34c9fd54bd7c90cfc7",
+    "author": "xaos-bot",
+    "email": "262248812+xaos-bot@users.noreply.github.com",
+    "date": "2026-10-19T02:08:56Z",
+    "timestamp": 1792375736,
+    "subject": "chore: update git tree visualisation",
+    "refs": ""
+  },
   {
     "sha": "2eb5aa570948df192104ae34c9fd54bd7c90cfc7",
     "short": "2eb5aa5",
@@ -16,7 +1655,7 @@
     "date": "2026-10-19T02:07:17Z",
     "timestamp": 1792375637,
     "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": "HEAD -> main, tag: v0.1.0, tag: latest, origin/main"
+    "refs": "tag: v0.1.0, tag: latest"
   },
   {
     "sha": "caa4b5d01a2fb2c2413442a97caefad3e98f1a58",
@@ -38,40 +1677,7 @@
     "date": "2026-10-15T07:45:46Z",
     "timestamp": 1792050346,
     "subject": "chore: humanise hard-wrapped comments and prose",
-    "refs": "origin/humanise/20261015-074546"
-  },
-  {
-    "sha": "eb0b08ed58f68de1186514268b8ccaf3dfdd29af",
-    "short": "eb0b08e",
-    "parents": "fa6f6f7a3f2e082d36b82220fd967a4189e868de",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-10-14T00:02:49+02:00",
-    "timestamp": 1791928969,
-    "subject": "chore(dc-init): update workflows,actions",
-    "refs": "tag: backup/main-pre-drop-20261013T234639Z"
-  },
-  {
-    "sha": "9895b9b6e61913b781520beeeb47c46c66756178",
-    "short": "9895b9b",
-    "parents": "187ba612b2a0bf6fce4acb72350c4afaf9cbfda6",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-10-14T00:02:49+02:00",
-    "timestamp": 1791928969,
-    "subject": "chore(dc-init): update workflows,actions",
-    "refs": "tag: backup/main-pre-drop-20261014T000731Z"
-  },
-  {
-    "sha": "111256d04c6c7198c32963c6de58204f284bd9c6",
-    "short": "111256d",
-    "parents": "e428031431fdd247fe0a34135655c1ce08ebf56b",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-10-14T00:02:49+02:00",
-    "timestamp": 1791928969,
-    "subject": "chore(dc-init): update workflows,actions",
-    "refs": "tag: backup/main-pre-drop-20261014T024735Z, tag: backup/main-pre-drop-20261014T022008Z"
+    "refs": ""
   },
   {
     "sha": "e2baaf2d8eea6179e1a5dc02ab254111f2ffab57",
@@ -82,61 +1688,6 @@
     "date": "2026-10-14T00:02:49+02:00",
     "timestamp": 1791928969,
     "subject": "chore(dc-init): update workflows,actions",
-    "refs": ""
-  },
-  {
-    "sha": "fa6f6f7a3f2e082d36b82220fd967a4189e868de",
-    "short": "fa6f6f7",
-    "parents": "cc203b3017c3255f64a1dc844e3ff9ab321d4b24",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-10-12T02:58:06Z",
-    "timestamp": 1791773886,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "cc203b3017c3255f64a1dc844e3ff9ab321d4b24",
-    "short": "cc203b3",
-    "parents": "fd2c9d3ab68c82926d18782f45b2022d0c3210ca",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-09-07T01:34:55Z",
-    "timestamp": 1788744895,
-    "subject": "chore: update git tree visualisation",
-    "refs": ""
-  },
-  {
-    "sha": "187ba612b2a0bf6fce4acb72350c4afaf9cbfda6",
-    "short": "187ba61",
-    "parents": "ac042892da27720c4cb0f3237e05a07a91cccabe",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-10-12T02:58:06Z",
-    "timestamp": 1791773886,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "e428031431fdd247fe0a34135655c1ce08ebf56b",
-    "short": "e428031",
-    "parents": "2810632d382ed0c4f6e4796d1a11dbd6ea6da394",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-10-12T02:58:06Z",
-    "timestamp": 1791773886,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "2810632d382ed0c4f6e4796d1a11dbd6ea6da394",
-    "short": "2810632",
-    "parents": "ad26ee52bdeb62918c926cfe5a4cfee138644db1",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-09-07T01:34:55Z",
-    "timestamp": 1788744895,
-    "subject": "chore: update git tree visualisation",
     "refs": ""
   },
   {
@@ -151,17 +1702,6 @@
     "refs": ""
   },
   {
-    "sha": "ac042892da27720c4cb0f3237e05a07a91cccabe",
-    "short": "ac04289",
-    "parents": "3375b25232fe213540b106e2d9ad699025eac344",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-09-07T01:34:55Z",
-    "timestamp": 1788744895,
-    "subject": "chore: update git tree visualisation",
-    "refs": ""
-  },
-  {
     "sha": "5e61723472fa26fcabc19bb155e4c3fb29acfe99",
     "short": "5e61723",
     "parents": "d87683f92823bd41254cc9c5f553312b35060a97",
@@ -173,39 +1713,6 @@
     "refs": ""
   },
   {
-    "sha": "fd2c9d3ab68c82926d18782f45b2022d0c3210ca",
-    "short": "fd2c9d3",
-    "parents": "07e0e486e2c61e583eb8be9930c32bb1c8920a46",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-08-17T00:31:21Z",
-    "timestamp": 1786926681,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "07e0e486e2c61e583eb8be9930c32bb1c8920a46",
-    "short": "07e0e48",
-    "parents": "3ab17869d3fa7b554bc9bf6eb79ea4f12d840448",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-07-13T01:25:43Z",
-    "timestamp": 1783905943,
-    "subject": "chore: update git tree visualisation",
-    "refs": ""
-  },
-  {
-    "sha": "ad26ee52bdeb62918c926cfe5a4cfee138644db1",
-    "short": "ad26ee5",
-    "parents": "7e9a9bc4ee9b2c3734ee8e57566a6b4195fbf9f0",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-08-17T00:31:21Z",
-    "timestamp": 1786926681,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
     "sha": "d87683f92823bd41254cc9c5f553312b35060a97",
     "short": "d87683f",
     "parents": "a156ada447f9ebb9d0bc7c36538581cef0c278ce",
@@ -213,39 +1720,6 @@
     "email": "262248812+xaos-bot@users.noreply.github.com",
     "date": "2026-08-17T00:31:21Z",
     "timestamp": 1786926681,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "3ab17869d3fa7b554bc9bf6eb79ea4f12d840448",
-    "short": "3ab1786",
-    "parents": "9bd0388bbfc6e30c7378f7b438d9dacabe40cc88",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-07-06T01:56:28Z",
-    "timestamp": 1783302988,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "9bd0388bbfc6e30c7378f7b438d9dacabe40cc88",
-    "short": "9bd0388",
-    "parents": "7e2b834bf76119996e262b3e1738318093d4c4bd",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-06-01T02:29:35Z",
-    "timestamp": 1780280975,
-    "subject": "chore: update git tree visualisation",
-    "refs": ""
-  },
-  {
-    "sha": "7e9a9bc4ee9b2c3734ee8e57566a6b4195fbf9f0",
-    "short": "7e9a9bc",
-    "parents": "a0ba0798b98d2cb8e747d84544345df29fb8b610",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-07-06T01:56:28Z",
-    "timestamp": 1783302988,
     "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
     "refs": ""
   },
@@ -261,39 +1735,6 @@
     "refs": ""
   },
   {
-    "sha": "7e2b834bf76119996e262b3e1738318093d4c4bd",
-    "short": "7e2b834",
-    "parents": "d2d94721b0cd857cc9422e214962c00708a3531d",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-05-25T02:06:28Z",
-    "timestamp": 1779674788,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "d2d94721b0cd857cc9422e214962c00708a3531d",
-    "short": "d2d9472",
-    "parents": "15ec6e71f4372cbfddb30dc9ccac309aba9d3aaa",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-04-20T01:23:05Z",
-    "timestamp": 1776648185,
-    "subject": "chore: update git tree visualisation",
-    "refs": ""
-  },
-  {
-    "sha": "a0ba0798b98d2cb8e747d84544345df29fb8b610",
-    "short": "a0ba079",
-    "parents": "b517217d25409d652deec0174b33e53ba86f97fe",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-05-25T02:06:28Z",
-    "timestamp": 1779674788,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
     "sha": "f24692035316f90829be2a1fcaaaf807eb32a8da",
     "short": "f246920",
     "parents": "557a79eb00386c8049733fce56500aed916879c5",
@@ -301,28 +1742,6 @@
     "email": "262248812+xaos-bot@users.noreply.github.com",
     "date": "2026-05-25T02:06:28Z",
     "timestamp": 1779674788,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "15ec6e71f4372cbfddb30dc9ccac309aba9d3aaa",
-    "short": "15ec6e7",
-    "parents": "862f983c533c84b41652e4839613d7dd04d2dc72",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-04-13T01:21:39Z",
-    "timestamp": 1776043299,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "b517217d25409d652deec0174b33e53ba86f97fe",
-    "short": "b517217",
-    "parents": "11515015308af7c46a643644054446055b975317",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-04-13T01:21:39Z",
-    "timestamp": 1776043299,
     "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
     "refs": ""
   },
@@ -338,39 +1757,6 @@
     "refs": ""
   },
   {
-    "sha": "862f983c533c84b41652e4839613d7dd04d2dc72",
-    "short": "862f983",
-    "parents": "015232fca519780e94d63703384ca828a23947ef",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-04-06T01:16:23Z",
-    "timestamp": 1775438183,
-    "subject": "chore: update git tree visualisation",
-    "refs": ""
-  },
-  {
-    "sha": "3375b25232fe213540b106e2d9ad699025eac344",
-    "short": "3375b25",
-    "parents": "8aba0489ec054f471cdd1b75690ca0fb3e04401f",
-    "author": "xaostech[bot]",
-    "email": "260314499+xaostech[bot]@users.noreply.github.com",
-    "date": "2026-04-01T02:33:39Z",
-    "timestamp": 1775010819,
-    "subject": "Merge pull request #2 from XAOSTECH:anglicise/20260401-023306",
-    "refs": ""
-  },
-  {
-    "sha": "11515015308af7c46a643644054446055b975317",
-    "short": "1151501",
-    "parents": "c31bf15f1c1e70a147692480bdbbae06fa6ade31",
-    "author": "xaostech[bot]",
-    "email": "260314499+xaostech[bot]@users.noreply.github.com",
-    "date": "2026-04-01T02:33:39Z",
-    "timestamp": 1775010819,
-    "subject": "Merge pull request #2 from XAOSTECH:anglicise/20260401-023306",
-    "refs": ""
-  },
-  {
     "sha": "d9935dc3d9678a475aefb6fbd369492026713f4c",
     "short": "d9935dc",
     "parents": "520a8ed784f0187ff9afb8f2aa153e0fdfae088d",
@@ -379,39 +1765,6 @@
     "date": "2026-04-01T02:33:39Z",
     "timestamp": 1775010819,
     "subject": "Merge pull request #2 from XAOSTECH:anglicise/20260401-023306",
-    "refs": ""
-  },
-  {
-    "sha": "015232fca519780e94d63703384ca828a23947ef",
-    "short": "015232f",
-    "parents": "f736b89cc8e1c6d0d19f4359ced2a1c9bcf44d86",
-    "author": "xaostech[bot]",
-    "email": "260314499+xaostech[bot]@users.noreply.github.com",
-    "date": "2026-04-01T02:33:39Z",
-    "timestamp": 1775010819,
-    "subject": "Merge pull request #2 from XAOSTECH:anglicise/20260401-023306",
-    "refs": ""
-  },
-  {
-    "sha": "8aba0489ec054f471cdd1b75690ca0fb3e04401f",
-    "short": "8aba048",
-    "parents": "6695950f69ee243ca22689b6aab757936063e6ff",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-04-01T02:33:06Z",
-    "timestamp": 1775010786,
-    "subject": "chore: convert American spellings to British English",
-    "refs": ""
-  },
-  {
-    "sha": "c31bf15f1c1e70a147692480bdbbae06fa6ade31",
-    "short": "c31bf15",
-    "parents": "0b1ac7a53cd9d5a7b262ae2623212b75db7e7f83",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-04-01T02:33:06Z",
-    "timestamp": 1775010786,
-    "subject": "chore: convert American spellings to British English",
     "refs": ""
   },
   {
@@ -426,50 +1779,6 @@
     "refs": ""
   },
   {
-    "sha": "f736b89cc8e1c6d0d19f4359ced2a1c9bcf44d86",
-    "short": "f736b89",
-    "parents": "d0286d1793c53267fc9528cf97b8dedcaf0c934c",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-04-01T02:33:06Z",
-    "timestamp": 1775010786,
-    "subject": "chore: convert American spellings to British English",
-    "refs": ""
-  },
-  {
-    "sha": "d0286d1793c53267fc9528cf97b8dedcaf0c934c",
-    "short": "d0286d1",
-    "parents": "426a33322014d0ff380424c31a5649d6e92df6c1",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-30T01:16:17Z",
-    "timestamp": 1774833377,
-    "subject": "chore: update git tree visualisation",
-    "refs": ""
-  },
-  {
-    "sha": "6695950f69ee243ca22689b6aab757936063e6ff",
-    "short": "6695950",
-    "parents": "6f56672e8ec4c000a58e0edaafa960ac1c9c087f",
-    "author": "χαος",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:43:30+01:00",
-    "timestamp": 1774734210,
-    "subject": "chore(README): clear lie",
-    "refs": ""
-  },
-  {
-    "sha": "0b1ac7a53cd9d5a7b262ae2623212b75db7e7f83",
-    "short": "0b1ac7a",
-    "parents": "1eddf0f324bb9b563dc5a8f0da64876b78b81a3a",
-    "author": "χαος",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:43:30+01:00",
-    "timestamp": 1774734210,
-    "subject": "chore(README): clear lie",
-    "refs": ""
-  },
-  {
     "sha": "739ffde7472b42825dd3cf3ab1058e2796ebb8ab",
     "short": "739ffde",
     "parents": "7eb1edc196ea7bd0d3a7ed771185cb4f96078e59",
@@ -478,39 +1787,6 @@
     "date": "2026-03-28T22:43:30+01:00",
     "timestamp": 1774734210,
     "subject": "chore(README): clear lie",
-    "refs": ""
-  },
-  {
-    "sha": "426a33322014d0ff380424c31a5649d6e92df6c1",
-    "short": "426a333",
-    "parents": "85ba0c09c15a91ad215086b3d1e1728377388ebc",
-    "author": "χαος",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:43:30+01:00",
-    "timestamp": 1774734210,
-    "subject": "chore(README): clear lie",
-    "refs": ""
-  },
-  {
-    "sha": "6f56672e8ec4c000a58e0edaafa960ac1c9c087f",
-    "short": "6f56672",
-    "parents": "95ca43c4a2c53e9132fbe3b3b0965508db398103",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-28T21:38:48Z",
-    "timestamp": 1774733928,
-    "subject": "chore: consolidate releases — absorb changes into v0.1.0",
-    "refs": ""
-  },
-  {
-    "sha": "1eddf0f324bb9b563dc5a8f0da64876b78b81a3a",
-    "short": "1eddf0f",
-    "parents": "d3d7e822ff2348298968d39f95d9544833edb644",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-28T21:38:48Z",
-    "timestamp": 1774733928,
-    "subject": "chore: consolidate releases — absorb changes into v0.1.0",
     "refs": ""
   },
   {
@@ -525,39 +1801,6 @@
     "refs": ""
   },
   {
-    "sha": "85ba0c09c15a91ad215086b3d1e1728377388ebc",
-    "short": "85ba0c0",
-    "parents": "2b9a6372855778d11b8592d714cfe07fc89895b6",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-28T21:38:48Z",
-    "timestamp": 1774733928,
-    "subject": "chore: consolidate releases — absorb changes into v0.1.0",
-    "refs": ""
-  },
-  {
-    "sha": "95ca43c4a2c53e9132fbe3b3b0965508db398103",
-    "short": "95ca43c",
-    "parents": "fd897f3ad67e4dbb1c015eec09eba2b714a6a3b2",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:37:27+01:00",
-    "timestamp": 1774733847,
-    "subject": "chore(dc-init): load workflows,actions",
-    "refs": ""
-  },
-  {
-    "sha": "d3d7e822ff2348298968d39f95d9544833edb644",
-    "short": "d3d7e82",
-    "parents": "36a3ac887868eb60fe5e929d4715e3fe17d29152",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:37:27+01:00",
-    "timestamp": 1774733847,
-    "subject": "chore(dc-init): load workflows,actions",
-    "refs": ""
-  },
-  {
     "sha": "81400d1026ee738b649746c98b6e9d92491b7087",
     "short": "81400d1",
     "parents": "6d9794c39f7f50b2b72ea8f5bb0a3989bfbcdd91",
@@ -566,39 +1809,6 @@
     "date": "2026-03-28T22:37:27+01:00",
     "timestamp": 1774733847,
     "subject": "chore(dc-init): load workflows,actions",
-    "refs": ""
-  },
-  {
-    "sha": "2b9a6372855778d11b8592d714cfe07fc89895b6",
-    "short": "2b9a637",
-    "parents": "5f7a061874a0660066bdabd7b841519cf024f5c4",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:37:27+01:00",
-    "timestamp": 1774733847,
-    "subject": "chore(dc-init): load workflows,actions",
-    "refs": ""
-  },
-  {
-    "sha": "fd897f3ad67e4dbb1c015eec09eba2b714a6a3b2",
-    "short": "fd897f3",
-    "parents": "449507060241a54a7a2beee4083b9767d48b12ad",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-28T21:11:51Z",
-    "timestamp": 1774732311,
-    "subject": "chore: update CHANGELOG for v0.1.2",
-    "refs": ""
-  },
-  {
-    "sha": "36a3ac887868eb60fe5e929d4715e3fe17d29152",
-    "short": "36a3ac8",
-    "parents": "c6d11ed15d06babace375e7096562725405fcb09",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-28T21:11:51Z",
-    "timestamp": 1774732311,
-    "subject": "chore: update CHANGELOG for v0.1.2",
     "refs": ""
   },
   {
@@ -613,39 +1823,6 @@
     "refs": ""
   },
   {
-    "sha": "5f7a061874a0660066bdabd7b841519cf024f5c4",
-    "short": "5f7a061",
-    "parents": "7d9321c7de33dc1f2eecb1720cbc66f3bfeb9cb6",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-28T21:11:51Z",
-    "timestamp": 1774732311,
-    "subject": "chore: update CHANGELOG for v0.1.2",
-    "refs": ""
-  },
-  {
-    "sha": "449507060241a54a7a2beee4083b9767d48b12ad",
-    "short": "4495070",
-    "parents": "dcc812ea71d49369be4e779987f3075d5410958f",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:11:32+01:00",
-    "timestamp": 1774732292,
-    "subject": "fix(recovery): verify pause before swapping, stop trusting API claims",
-    "refs": ""
-  },
-  {
-    "sha": "c6d11ed15d06babace375e7096562725405fcb09",
-    "short": "c6d11ed",
-    "parents": "3b503570daf354744db67448d5d64fee62189806",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:11:32+01:00",
-    "timestamp": 1774732292,
-    "subject": "fix(recovery): verify pause before swapping, stop trusting API claims",
-    "refs": ""
-  },
-  {
     "sha": "1d6f691e3140b25c874451aa93e8fe19f9cb1919",
     "short": "1d6f691",
     "parents": "7151cdf2bbc100e4a4f54a6212b53e5a69fa1f9b",
@@ -654,39 +1831,6 @@
     "date": "2026-03-28T22:11:32+01:00",
     "timestamp": 1774732292,
     "subject": "fix(recovery): verify pause before swapping, stop trusting API claims",
-    "refs": ""
-  },
-  {
-    "sha": "7d9321c7de33dc1f2eecb1720cbc66f3bfeb9cb6",
-    "short": "7d9321c",
-    "parents": "557f7b2846441f713779cc6f4091a056f0f712bd",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-28T22:11:32+01:00",
-    "timestamp": 1774732292,
-    "subject": "fix(recovery): verify pause before swapping, stop trusting API claims",
-    "refs": ""
-  },
-  {
-    "sha": "dcc812ea71d49369be4e779987f3075d5410958f",
-    "short": "dcc812e",
-    "parents": "e3635d0f3704bde16b9e6553257905b7d7dcc116",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-27T17:45:50Z",
-    "timestamp": 1774633550,
-    "subject": "chore: update CHANGELOG for v0.1.1",
-    "refs": ""
-  },
-  {
-    "sha": "3b503570daf354744db67448d5d64fee62189806",
-    "short": "3b50357",
-    "parents": "867c80ce6dd7389ee6990d3904bf29b2fb96dc1c",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-27T17:45:50Z",
-    "timestamp": 1774633550,
-    "subject": "chore: update CHANGELOG for v0.1.1",
     "refs": ""
   },
   {
@@ -701,39 +1845,6 @@
     "refs": ""
   },
   {
-    "sha": "557f7b2846441f713779cc6f4091a056f0f712bd",
-    "short": "557f7b2",
-    "parents": "7e203bc35e23c87a545d4959209cfcff1eba60f0",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-27T17:45:50Z",
-    "timestamp": 1774633550,
-    "subject": "chore: update CHANGELOG for v0.1.1",
-    "refs": ""
-  },
-  {
-    "sha": "e3635d0f3704bde16b9e6553257905b7d7dcc116",
-    "short": "e3635d0",
-    "parents": "f8e7e1818c8880cba14bec1bbd6bd170fdcc48d3",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:45:17+01:00",
-    "timestamp": 1774633517,
-    "subject": "feat(recovery): wait for folder to reach 150 MB before cascade",
-    "refs": ""
-  },
-  {
-    "sha": "867c80ce6dd7389ee6990d3904bf29b2fb96dc1c",
-    "short": "867c80c",
-    "parents": "5c99d8d9421b10e4333ab8a3a4dd58524b1f6ece",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:45:17+01:00",
-    "timestamp": 1774633517,
-    "subject": "feat(recovery): wait for folder to reach 150 MB before cascade",
-    "refs": ""
-  },
-  {
     "sha": "18245ced7fc32efb39e02d3632cd6d85d4c5541e",
     "short": "18245ce",
     "parents": "cdefaa118d08d89b117419f4b7679fe3dad71ca2",
@@ -742,39 +1853,6 @@
     "date": "2026-03-27T18:45:17+01:00",
     "timestamp": 1774633517,
     "subject": "feat(recovery): wait for folder to reach 150 MB before cascade",
-    "refs": ""
-  },
-  {
-    "sha": "7e203bc35e23c87a545d4959209cfcff1eba60f0",
-    "short": "7e203bc",
-    "parents": "7c0e49e04df3ff249c081fbb3de002932740136b",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:45:17+01:00",
-    "timestamp": 1774633517,
-    "subject": "feat(recovery): wait for folder to reach 150 MB before cascade",
-    "refs": ""
-  },
-  {
-    "sha": "f8e7e1818c8880cba14bec1bbd6bd170fdcc48d3",
-    "short": "f8e7e18",
-    "parents": "9e885b77016029a4f7a0fa5002288723b5b1f924",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:44:24+01:00",
-    "timestamp": 1774633464,
-    "subject": "fix(recovery): gate cascade on download start, add log timestamps",
-    "refs": ""
-  },
-  {
-    "sha": "5c99d8d9421b10e4333ab8a3a4dd58524b1f6ece",
-    "short": "5c99d8d",
-    "parents": "cc55d2ff9a5fb94ba49806d5ed28231bbcdc720b",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:44:24+01:00",
-    "timestamp": 1774633464,
-    "subject": "fix(recovery): gate cascade on download start, add log timestamps",
     "refs": ""
   },
   {
@@ -789,39 +1867,6 @@
     "refs": ""
   },
   {
-    "sha": "7c0e49e04df3ff249c081fbb3de002932740136b",
-    "short": "7c0e49e",
-    "parents": "1d85635e7429581de70baff74b0773108859f50a",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:44:24+01:00",
-    "timestamp": 1774633464,
-    "subject": "fix(recovery): gate cascade on download start, add log timestamps",
-    "refs": ""
-  },
-  {
-    "sha": "9e885b77016029a4f7a0fa5002288723b5b1f924",
-    "short": "9e885b7",
-    "parents": "0cb94ed7d6c7f01972b4c6d2183367474675787b",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:35:49+01:00",
-    "timestamp": 1774632949,
-    "subject": "feat(GUI): export raw logs",
-    "refs": ""
-  },
-  {
-    "sha": "cc55d2ff9a5fb94ba49806d5ed28231bbcdc720b",
-    "short": "cc55d2f",
-    "parents": "8b19033ffdba503af226ecd66475db141cee1f99",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:35:49+01:00",
-    "timestamp": 1774632949,
-    "subject": "feat(GUI): export raw logs",
-    "refs": ""
-  },
-  {
     "sha": "8085d6b6b7a7868697700e384d40a4a87c8fc596",
     "short": "8085d6b",
     "parents": "d1678c9f3f310e16f016962805a337163550a038",
@@ -830,39 +1875,6 @@
     "date": "2026-03-27T18:35:49+01:00",
     "timestamp": 1774632949,
     "subject": "feat(GUI): export raw logs",
-    "refs": ""
-  },
-  {
-    "sha": "1d85635e7429581de70baff74b0773108859f50a",
-    "short": "1d85635",
-    "parents": "b1e846e75d491523cae7e700a5760298490bdf1a",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T18:35:49+01:00",
-    "timestamp": 1774632949,
-    "subject": "feat(GUI): export raw logs",
-    "refs": ""
-  },
-  {
-    "sha": "0cb94ed7d6c7f01972b4c6d2183367474675787b",
-    "short": "0cb94ed",
-    "parents": "699b40ecac83c6d88e85cf90a6ce4c58d080e885",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T03:21:48+01:00",
-    "timestamp": 1774578108,
-    "subject": "fix: UIA stall + download manager awareness",
-    "refs": ""
-  },
-  {
-    "sha": "8b19033ffdba503af226ecd66475db141cee1f99",
-    "short": "8b19033",
-    "parents": "cafd94036c74125aa5bcb90fcd408889e49a6bcd",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T03:21:48+01:00",
-    "timestamp": 1774578108,
-    "subject": "fix: UIA stall + download manager awareness",
     "refs": ""
   },
   {
@@ -877,39 +1889,6 @@
     "refs": ""
   },
   {
-    "sha": "b1e846e75d491523cae7e700a5760298490bdf1a",
-    "short": "b1e846e",
-    "parents": "6145474b820a83ccd1f4b8ae4ca6738ebff0b9c7",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-27T03:21:48+01:00",
-    "timestamp": 1774578108,
-    "subject": "fix: UIA stall + download manager awareness",
-    "refs": ""
-  },
-  {
-    "sha": "6145474b820a83ccd1f4b8ae4ca6738ebff0b9c7",
-    "short": "6145474",
-    "parents": "693582a5e1a159629058e7e9c0a2a2731f8364f6",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T21:42:08+01:00",
-    "timestamp": 1774557728,
-    "subject": "chore(dc-init): load workflows,actions",
-    "refs": ""
-  },
-  {
-    "sha": "cafd94036c74125aa5bcb90fcd408889e49a6bcd",
-    "short": "cafd940",
-    "parents": "699b40ecac83c6d88e85cf90a6ce4c58d080e885",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-26T19:52:19Z",
-    "timestamp": 1774554739,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
     "sha": "3363bee9ac911e147a9939dbdb510704ba5ed981",
     "short": "3363bee",
     "parents": "c931976e3bf3c88d72d0daa8e49526a83ed96354",
@@ -918,39 +1897,6 @@
     "date": "2026-03-26T19:52:19Z",
     "timestamp": 1774554739,
     "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "693582a5e1a159629058e7e9c0a2a2731f8364f6",
-    "short": "693582a",
-    "parents": "c9f833991e94d6f0375781886ba36ca75afcb554",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-26T19:52:19Z",
-    "timestamp": 1774554739,
-    "subject": "chore: update CHANGELOG for v0.1.0 (re-release)",
-    "refs": ""
-  },
-  {
-    "sha": "c9f833991e94d6f0375781886ba36ca75afcb554",
-    "short": "c9f8339",
-    "parents": "565ec4d0e53d0f3ee2ca380639b1084dc1dd3a6b",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T20:17:35+01:00",
-    "timestamp": 1774552655,
-    "subject": "chore(dc-init): load workflows,actions",
-    "refs": ""
-  },
-  {
-    "sha": "699b40ecac83c6d88e85cf90a6ce4c58d080e885",
-    "short": "699b40e",
-    "parents": "9b04353a7cbff60305d2ad1ee2316134d6c3a1c2",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T20:16:52+01:00",
-    "timestamp": 1774552612,
-    "subject": "fix(build-gui): permissions",
     "refs": ""
   },
   {
@@ -965,28 +1911,6 @@
     "refs": ""
   },
   {
-    "sha": "565ec4d0e53d0f3ee2ca380639b1084dc1dd3a6b",
-    "short": "565ec4d",
-    "parents": "0eaff900afd0215a893a6032b53fb072066d79d4",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T20:16:52+01:00",
-    "timestamp": 1774552612,
-    "subject": "fix(build-gui): permissions",
-    "refs": ""
-  },
-  {
-    "sha": "9b04353a7cbff60305d2ad1ee2316134d6c3a1c2",
-    "short": "9b04353",
-    "parents": "d87ecf245a603886db70d9a219679cf4c11d3f45",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T20:04:59+01:00",
-    "timestamp": 1774551899,
-    "subject": "docs: add trust/verification section, update for UIA cascade",
-    "refs": ""
-  },
-  {
     "sha": "83e6e777f025d78de8f8340847cbc5c8de9b7d39",
     "short": "83e6e77",
     "parents": "16018f5db3b8018d69b2a3c76b94bf30cffeee08",
@@ -995,28 +1919,6 @@
     "date": "2026-03-26T20:04:59+01:00",
     "timestamp": 1774551899,
     "subject": "docs: add trust/verification section, update for UIA cascade",
-    "refs": ""
-  },
-  {
-    "sha": "0eaff900afd0215a893a6032b53fb072066d79d4",
-    "short": "0eaff90",
-    "parents": "9c77e4058093dc15bd16def2f98d7c44dd6a56e8",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T20:04:59+01:00",
-    "timestamp": 1774551899,
-    "subject": "docs: add trust/verification section, update for UIA cascade",
-    "refs": ""
-  },
-  {
-    "sha": "d87ecf245a603886db70d9a219679cf4c11d3f45",
-    "short": "d87ecf2",
-    "parents": "1b793a9a9cf095ada53faf41754ac122049dd110",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T19:51:51+01:00",
-    "timestamp": 1774551111,
-    "subject": "feat(recovery): UI Automation for pause/resume via accessibility tree",
     "refs": ""
   },
   {
@@ -1031,28 +1933,6 @@
     "refs": ""
   },
   {
-    "sha": "9c77e4058093dc15bd16def2f98d7c44dd6a56e8",
-    "short": "9c77e40",
-    "parents": "1b793a9a9cf095ada53faf41754ac122049dd110",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T19:51:51+01:00",
-    "timestamp": 1774551111,
-    "subject": "feat(recovery): UI Automation for pause/resume via accessibility tree",
-    "refs": ""
-  },
-  {
-    "sha": "1b793a9a9cf095ada53faf41754ac122049dd110",
-    "short": "1b793a9",
-    "parents": "c03bf93dbadca6caca5be68410cb6bf4e99819de",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T19:34:52+01:00",
-    "timestamp": 1774550092,
-    "subject": "feat(recovery): new URI format, diagnostic suspend, richer errors",
-    "refs": ""
-  },
-  {
     "sha": "3bf09d3f9644316eb15bdf0caf0cc4cb09e7ef13",
     "short": "3bf09d3",
     "parents": "24ba222652a51bb002237afd09c8a5ad5161d8d7",
@@ -1061,17 +1941,6 @@
     "date": "2026-03-26T19:34:52+01:00",
     "timestamp": 1774550092,
     "subject": "feat(recovery): new URI format, diagnostic suspend, richer errors",
-    "refs": ""
-  },
-  {
-    "sha": "c03bf93dbadca6caca5be68410cb6bf4e99819de",
-    "short": "c03bf93",
-    "parents": "9506d4eeb152828b96e21f2ee268fe5562ca21ed",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T19:31:38+01:00",
-    "timestamp": 1774549898,
-    "subject": "fix(recovery): user-action fallback when suspend fails",
     "refs": ""
   },
   {
@@ -1086,17 +1955,6 @@
     "refs": ""
   },
   {
-    "sha": "9506d4eeb152828b96e21f2ee268fe5562ca21ed",
-    "short": "9506d4e",
-    "parents": "5af8bbd571966cdbb436b9c14d96ff5b22eff566",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T19:25:26+01:00",
-    "timestamp": 1774549526,
-    "subject": "fix(ui): cursor not resetting after drive scan completes",
-    "refs": ""
-  },
-  {
     "sha": "b8c5ad7c638cc1f7d76608e583caae5d2f5adfd8",
     "short": "b8c5ad7",
     "parents": "4d4bb4628c818f6b08636cc5afedc4e54148df54",
@@ -1105,17 +1963,6 @@
     "date": "2026-03-26T19:25:26+01:00",
     "timestamp": 1774549526,
     "subject": "fix(ui): cursor not resetting after drive scan completes",
-    "refs": ""
-  },
-  {
-    "sha": "5af8bbd571966cdbb436b9c14d96ff5b22eff566",
-    "short": "5af8bbd",
-    "parents": "9070447e5f018974937f891801b8c523505a9d9c",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-26T19:25:19+01:00",
-    "timestamp": 1774549519,
-    "subject": "refactor(scanner): BFS search, one-per-drive stop, array targets",
     "refs": ""
   },
   {
@@ -1130,17 +1977,6 @@
     "refs": ""
   },
   {
-    "sha": "9070447e5f018974937f891801b8c523505a9d9c",
-    "short": "9070447",
-    "parents": "ab2a8e1ba63072b692f915ac804f091274cc7839",
-    "author": "xaos-bot",
-    "email": "262248812+xaos-bot@users.noreply.github.com",
-    "date": "2026-03-25T00:20:47Z",
-    "timestamp": 1774398047,
-    "subject": "chore: update CHANGELOG for v0.1.0",
-    "refs": ""
-  },
-  {
     "sha": "fbbf85e8feef7e6c9eea6d9fb2e1a54fc6457b8a",
     "short": "fbbf85e",
     "parents": "0c604697879ecbb72b065babdcb80f727e18c295",
@@ -1152,17 +1988,6 @@
     "refs": ""
   },
   {
-    "sha": "ab2a8e1ba63072b692f915ac804f091274cc7839",
-    "short": "ab2a8e1",
-    "parents": "04c09bfbdfc748b63bf3f0b4e0b6eb290cdf8a1c",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-25T01:18:13+01:00",
-    "timestamp": 1774397893,
-    "subject": "fix(version): strip v prefix and +sha suffix from displayed version",
-    "refs": ""
-  },
-  {
     "sha": "0c604697879ecbb72b065babdcb80f727e18c295",
     "short": "0c60469",
     "parents": "41e556c3bcc6da0a04e4cf64c7da25ebb2e77e0f",
@@ -1171,17 +1996,6 @@
     "date": "2026-03-25T01:18:13+01:00",
     "timestamp": 1774397893,
     "subject": "fix(version): strip v prefix and +sha suffix from displayed version",
-    "refs": ""
-  },
-  {
-    "sha": "04c09bfbdfc748b63bf3f0b4e0b6eb290cdf8a1c",
-    "short": "04c09bf",
-    "parents": "03c11b949d5f8af7b1ea631ce2cbef82ae6717f5",
-    "author": "xaoscience",
-    "email": "69734795+xaoscience@users.noreply.github.com",
-    "date": "2026-03-25T01:18:06+01:00",
-    "timestamp": 1774397886,
-    "subject": "fix(scanner): recursive search across all drives for Epic Games folders",
     "refs": ""
   },
   {
@@ -1307,14 +2121,12 @@
   }
 ],
   "branches": [
-  {"name":"2eb5aa570948df192104ae34c9fd54bd7c90cfc7 chore: update CHANGELOG for v0.1.0 (re-release)","sha":"*","current":false,"merged":false}
+  {"name":"29a1f011c6c7777d995a85a8406c8bdd614ba58f chore(workflows): update source-resolved action dependencies","sha":"*","current":false,"merged":false}
 ],
   "tags": [
-  {"name":"backup/main-pre-drop-20261013T234639Z","sha":"eb0b08ed58f68de1186514268b8ccaf3dfdd29af"},
-  {"name":"backup/main-pre-drop-20261014T000731Z","sha":"9895b9b6e61913b781520beeeb47c46c66756178"},
-  {"name":"backup/main-pre-drop-20261014T022008Z","sha":"111256d04c6c7198c32963c6de58204f284bd9c6"},
-  {"name":"backup/main-pre-drop-20261014T024735Z","sha":"111256d04c6c7198c32963c6de58204f284bd9c6"},
-  {"name":"latest","sha":"446020c2aad07728768368005211af213affa08c"},
-  {"name":"v0.1.0","sha":"f4d3f40a081feb9f4318da60fd8e989825e93709"}
+  {"name":"backup/main-pre-drop-20261214T170106Z","sha":"f450c862c484a97a789dd092e148733a2f5d4356"},
+  {"name":"latest","sha":"2fae5df8ca710bc700d0b4fa9c89711103b5ac93"},
+  {"name":"v0.1.0","sha":"f4d3f40a081feb9f4318da60fd8e989825e93709"},
+  {"name":"v0.1.1","sha":"f7a2bba199b7ecd9e344194ec799e5e54bb999d0"}
 ]
 }
